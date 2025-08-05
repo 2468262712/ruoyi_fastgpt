@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  backend:
+    image: ruoyi_hd
+    ports:
+      - "9099:9099"
+    env_file:
+      - ./.env.prod  # 使用当前目录下的.env.prod文件
+    volumes:
+      - ./ruoyi-fastapi-backend/logs:/app/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9099/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

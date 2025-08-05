@@ -1,0 +1,19 @@
+# 排除缓存和临时文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 排除IDE文件
+.vscode/
+.idea/
+
+# 排除日志文件
+logs/
+*.log
+
+
+
+# 排除git文件
+.git/
+.gitignore
+

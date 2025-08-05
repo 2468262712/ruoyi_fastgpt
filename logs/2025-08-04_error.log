@@ -1,0 +1,1669 @@
+2025-08-04 09:28:50.115 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 09:28:50.116 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 09:28:50.211 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 09:28:50.212 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 09:28:50.231 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 09:28:50.397 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 09:28:50.443 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 09:28:50.444 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 10:00:23.321 | 2ac1ff06b3c2441daf75474612d1499a | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为2ab1df39-8ac3-494d-9cc1-9076ce92b569的会话获取图片验证码成功
+2025-08-04 14:17:00.327 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 14:17:00.329 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 14:17:00.499 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 14:17:00.500 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 14:17:00.510 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 14:17:00.663 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 14:17:00.721 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 14:17:00.721 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 14:17:55.304 | e136541b94ec4b3b8d394e5a6f5408ce | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为e6fdec72-3a1a-4186-bb42-f76f6f696e72的会话获取图片验证码成功
+2025-08-04 14:25:13.209 | 1a79eae2c8a34996bbd1379c51ddac4e | WARNING  | module_admin.service.login_service:authenticate_user:124 - 密码错误
+2025-08-04 14:25:13.210 | 1a79eae2c8a34996bbd1379c51ddac4e | WARNING  | module_admin.annotation.log_annotation:wrapper:123 - 密码错误
+2025-08-04 14:26:51.784 | a407b6bf81044681b6f7e16035048e2a | WARNING  | module_admin.service.login_service:authenticate_user:124 - 密码错误
+2025-08-04 14:26:51.784 | a407b6bf81044681b6f7e16035048e2a | WARNING  | module_admin.annotation.log_annotation:wrapper:123 - 密码错误
+2025-08-04 14:27:00.171 | 1167f3528c8c4880bb8d166f7b530442 | INFO     | module_admin.service.user_service:edit_user_services:307 - 未找到用户 admin 的 users 记录
+2025-08-04 14:27:00.172 | 1167f3528c8c4880bb8d166f7b530442 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 14:27:00.558 | c2d75efbece5416ab438612eebd5b076 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 14:27:00.792 | f901f8bd0e4d4df9bb8f87895047b88c | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 14:30:11.906 | e0e086d1a7374ba5aa26cf6011406b25 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为57a03b6f-0a26-49a9-a57a-2bf605b45fa0的会话获取图片验证码成功
+2025-08-04 14:30:19.719 | bee6435e59fb446d9f266f596e643a35 | INFO     | module_admin.service.user_service:edit_user_services:307 - 未找到用户 admin 的 users 记录
+2025-08-04 14:30:19.720 | bee6435e59fb446d9f266f596e643a35 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 14:30:19.781 | 0988df7a3b454c5aacf124893581c0e3 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 14:30:20.119 | 472dbe9c32e240129d6df042b584e853 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 14:34:41.862 | e8bf24c965254c08ae5a8aae8c788285 | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 14:34:42.898 | 0ebe7721254b4179b9798976ee0e8479 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为0bc9a274-85f2-4d5a-b944-b2846c68c8f3的会话获取图片验证码成功
+2025-08-04 14:34:48.615 | 05ff6e181ba74ef0907eb8a10c51d169 | INFO     | module_admin.service.user_service:edit_user_services:307 - 未找到用户 admin 的 users 记录
+2025-08-04 14:34:48.616 | 05ff6e181ba74ef0907eb8a10c51d169 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 14:34:48.661 | 06dee0cfb6b6477abe6838cd2b759930 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 14:34:48.998 | 7419041c3d764c0aadef1730666e37ba | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 14:43:10.117 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 14:43:10.118 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 14:43:15.530 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 14:43:15.532 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 14:43:15.578 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 14:43:15.578 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 14:43:15.589 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 14:43:15.724 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 14:43:15.765 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 14:43:15.765 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 15:07:44.546 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 15:07:44.548 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 15:07:49.587 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 15:07:49.588 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 15:07:49.627 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 15:07:49.628 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 15:07:49.638 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 15:07:49.803 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 15:07:49.840 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 15:07:49.840 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 15:07:59.551 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 15:07:59.552 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 15:08:04.410 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 15:08:04.412 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 15:08:04.472 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 15:08:04.472 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 15:08:04.484 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 15:08:04.609 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 15:08:04.649 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 15:08:04.649 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 15:08:44.226 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 15:08:44.226 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 15:08:49.384 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 15:08:49.385 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 15:08:49.431 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 15:08:49.431 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 15:08:49.442 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 15:08:49.579 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 15:08:49.613 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 15:08:49.614 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 15:11:31.047 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 15:11:31.047 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 15:11:36.023 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 15:11:36.024 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 15:11:36.070 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 15:11:36.071 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 15:11:36.082 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 15:11:36.250 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 15:11:36.292 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 15:11:36.293 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 15:26:55.155 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 15:26:55.156 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 15:27:00.115 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 15:27:00.117 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 15:27:00.170 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 15:27:00.170 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 15:27:00.182 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 15:27:00.321 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 15:27:00.362 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 15:27:00.362 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 15:27:08.156 | fbb74b908cc34bfa853d49212eebe8d6 | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 15:27:10.180 | 616c556f7c7c434caec61b622a490136 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为a52ab5bf-9450-4203-beb3-5209d14e205b的会话获取图片验证码成功
+2025-08-04 15:27:19.278 | b79603e2acb447a599914f577c54c53e | WARNING  | module_admin.service.login_service:authenticate_user:98 - 用户不存在
+2025-08-04 15:27:19.279 | b79603e2acb447a599914f577c54c53e | WARNING  | module_admin.annotation.log_annotation:wrapper:123 - 用户不存在
+2025-08-04 15:27:31.459 | ad6c17c8b1af4a8dbe6e3f72a10025ef | ERROR    | module_admin.annotation.log_annotation:wrapper:129 - 'AppSettings' object has no attribute 'imgest_url'
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\multiprocessing\spawn.py", line 116, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 292
+               │     └ 3
+               └ <function _main at 0x000001E70CBEF400>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\multiprocessing\spawn.py", line 129, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 292
+           │    └ <function BaseProcess._bootstrap at 0x000001E70CB3E4D0>
+           └ <SpawnProcess name='SpawnProcess-7' parent=32816 started>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x000001E70CB3DB40>
+    └ <SpawnProcess name='SpawnProcess-7' parent=32816 started>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {'config': <uvicorn.config.Config object at 0x000001E70CC11600>, 'target': <bound method Server.run of <uvicorn.server.Server...
+    │    │        │    │        └ <SpawnProcess name='SpawnProcess-7' parent=32816 started>
+    │    │        │    └ ()
+    │    │        └ <SpawnProcess name='SpawnProcess-7' parent=32816 started>
+    │    └ <function subprocess_started at 0x000001E70EFE2830>
+    └ <SpawnProcess name='SpawnProcess-7' parent=32816 started>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+    │              └ [<socket.socket fd=352, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('0.0.0.0', 9099)>]
+    └ <bound method Server.run of <uvicorn.server.Server object at 0x000001E70CC11720>>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ [<socket.socket fd=352, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('0.0.0.0', 9099)>]
+           │       │   │    └ <function Server.serve at 0x000001E70EFC3130>
+           │       │   └ <uvicorn.server.Server object at 0x000001E70CC11720>
+           │       └ <function run at 0x000001E70CC020E0>
+           └ <module 'asyncio' from 'D:\\Andaco\\anaconda3\\envs\\ruoyi\\lib\\asyncio\\__init__.py'>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+           │    │                  └ <coroutine object Server.serve at 0x000001E7340A8430>
+           │    └ <function BaseEventLoop.run_until_complete at 0x000001E70E82FB50>
+           └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\base_events.py", line 636, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x000001E70E82FAC0>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\base_events.py", line 603, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000001E70E831630>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\base_events.py", line 1909, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x000001E70E77CD30>
+    └ <Handle Task.task_wakeup(<Future finished result=None>)>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.task_wakeup(<Future finished result=None>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.task_wakeup(<Future finished result=None>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.task_wakeup(<Future finished result=None>)>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\uvicorn\protocols\http\httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+                   └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x000001E70EF4BF40>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x000001E735...
+                 │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x000001E...
+                 │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+                 │    └ <fastapi.applications.FastAPI object at 0x000001E70CC119C0>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x000001E70EF4BF40>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x000001E735...
+                           │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x000001E...
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x000001E735...
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x000001E...
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x000001E7351CDF00>
+          └ <fastapi.applications.FastAPI object at 0x000001E70CC119C0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x000001E7351F0F70>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x000001E...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <middlewares.trace_middleware.middle.TraceASGIMiddleware object at 0x000001E7351CE050>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x000001E7351CDF00>
+
+  File "E:\lanbu2025\ruoyi-fastapi-backend\middlewares\trace_middleware\middle.py", line 47, in __call__
+    await self.app(scope, handle_outgoing_receive, handle_outgoing_request)
+          │    │   │      │                        └ <function TraceASGIMiddleware.__call__.<locals>.handle_outgoing_request at 0x000001E7352EB130>
+          │    │   │      └ <function RequestResponseCycle.receive at 0x000001E7352EAF80>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <starlette.middleware.gzip.GZipMiddleware object at 0x000001E7351CE080>
+          └ <middlewares.trace_middleware.middle.TraceASGIMiddleware object at 0x000001E7351CE050>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\gzip.py", line 29, in __call__
+    await responder(scope, receive, send)
+          │         │      │        └ <function TraceASGIMiddleware.__call__.<locals>.handle_outgoing_request at 0x000001E7352EB130>
+          │         │      └ <function RequestResponseCycle.receive at 0x000001E7352EAF80>
+          │         └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          └ <starlette.middleware.gzip.GZipResponder object at 0x000001E735427A90>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\gzip.py", line 130, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <function TraceASGIMiddleware.__call__.<locals>.handle_outgoing_request at 0x000001E7352EB130>
+                           │      └ <function RequestResponseCycle.receive at 0x000001E7352EAF80>
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\gzip.py", line 46, in __call__
+    await self.app(scope, receive, self.send_with_compression)
+          │    │   │      │        │    └ <function IdentityResponder.send_with_compression at 0x000001E7318EDFC0>
+          │    │   │      │        └ <starlette.middleware.gzip.GZipResponder object at 0x000001E735427A90>
+          │    │   │      └ <function RequestResponseCycle.receive at 0x000001E7352EAF80>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <starlette.middleware.cors.CORSMiddleware object at 0x000001E7351CE0E0>
+          └ <starlette.middleware.gzip.GZipResponder object at 0x000001E735427A90>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+          │    │               │      │        │                     └ Headers({'x-forwarded-host': 'localhost', 'x-forwarded-proto': 'http', 'x-forwarded-port': '80', 'x-forwarded-for': '127.0.0....
+          │    │               │      │        └ <bound method IdentityResponder.send_with_compression of <starlette.middleware.gzip.GZipResponder object at 0x000001E735427A90>>
+          │    │               │      └ <function RequestResponseCycle.receive at 0x000001E7352EAF80>
+          │    │               └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <function CORSMiddleware.simple_response at 0x000001E7318EDA20>
+          └ <starlette.middleware.cors.CORSMiddleware object at 0x000001E7351CE0E0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\cors.py", line 144, in simple_response
+    await self.app(scope, receive, send)
+          │    │   │      │        └ functools.partial(<bound method CORSMiddleware.send of <starlette.middleware.cors.CORSMiddleware object at 0x000001E7351CE0E0...
+          │    │   │      └ <function RequestResponseCycle.receive at 0x000001E7352EAF80>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x000001E7351CE110>
+          └ <starlette.middleware.cors.CORSMiddleware object at 0x000001E7351CE0E0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ functools.partial(<bound method CORSMiddleware.send of <starlette.middleware.cors.CORSMiddleware object at 0x000001E7351CE0E0...
+          │                            │    │    │     │      └ <function RequestResponseCycle.receive at 0x000001E7352EAF80>
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │                            │    │    └ <starlette.requests.Request object at 0x000001E7354276D0>
+          │                            │    └ <fastapi.routing.APIRouter object at 0x000001E733DEA320>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x000001E7351CE110>
+          └ <function wrap_app_handling_exceptions at 0x000001E70FFAA050>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001E7352EA830>
+          │   │      └ <function RequestResponseCycle.receive at 0x000001E7352EAF80>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          └ <fastapi.routing.APIRouter object at 0x000001E733DEA320>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001E7352EA830>
+          │    │                │      └ <function RequestResponseCycle.receive at 0x000001E7352EAF80>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x000001E733DEA320>>
+          └ <fastapi.routing.APIRouter object at 0x000001E733DEA320>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001E7352EA830>
+          │     │      │      └ <function RequestResponseCycle.receive at 0x000001E7352EAF80>
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │     └ <function Route.handle at 0x000001E70FFAB640>
+          └ APIRoute(path='/login', name='login', methods=['POST'])
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001E7352EA830>
+          │    │   │      └ <function RequestResponseCycle.receive at 0x000001E7352EAF80>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <function request_response.<locals>.app at 0x000001E733E0C5E0>
+          └ APIRoute(path='/login', name='login', methods=['POST'])
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 78, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001E7352EA830>
+          │                            │    │        │      └ <function RequestResponseCycle.receive at 0x000001E7352EAF80>
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │                            │    └ <starlette.requests.Request object at 0x000001E735426FE0>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x000001E7352EB010>
+          └ <function wrap_app_handling_exceptions at 0x000001E70FFAA050>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001E7352EA7A0>
+          │   │      └ <function RequestResponseCycle.receive at 0x000001E7352EAF80>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          └ <function request_response.<locals>.app.<locals>.app at 0x000001E7352EB010>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 75, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x000001E735426FE0>
+                     └ <function get_request_handler.<locals>.app at 0x000001E733E0C4C0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\fastapi\routing.py", line 302, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x000001E70FFC51B0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\fastapi\routing.py", line 213, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'form_data': <module_admin.service.login_service.CustomOAuth2PasswordRequestForm object at 0x000001E73534D180>, 'query_db': ...
+                 │         └ <function login at 0x000001E733568550>
+                 └ Dependant(path_params=[], query_params=[], header_params=[], cookie_params=[], body_params=[], dependencies=[Dependant(path_p...
+
+> File "E:\lanbu2025\ruoyi-fastapi-backend\module_admin\annotation\log_annotation.py", line 121, in wrapper
+    result = await func(*args, **kwargs)
+                   │     │       └ {'form_data': <module_admin.service.login_service.CustomOAuth2PasswordRequestForm object at 0x000001E73534D180>, 'query_db': ...
+                   │     └ ()
+                   └ <function login at 0x000001E7335684C0>
+
+  File "E:\lanbu2025\ruoyi-fastapi-backend\module_admin\controller\login_controller.py", line 42, in login
+    result = await LoginService.authenticate_user(request, query_db, user)
+                   │            │                 │        │         └ UserLogin(user_name='cs2', password='123456', code='', uuid='', login_info={'ipaddr': '127.0.0.1', 'loginLocation': '内网IP', '...
+                   │            │                 │        └ <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x000001E73534D2A0>
+                   │            │                 └ <starlette.requests.Request object at 0x000001E735426FE0>
+                   │            └ <classmethod(<function LoginService.authenticate_user at 0x000001E733055E10>)>
+                   └ <class 'module_admin.service.login_service.LoginService'>
+
+  File "E:\lanbu2025\ruoyi-fastapi-backend\module_admin\service\login_service.py", line 132, in authenticate_user
+    external_cookie = await ExternalLoginService.login_to_external_system(
+                            │                    └ <staticmethod(<function ExternalLoginService.login_to_external_system at 0x000001E7330564D0>)>
+                            └ <class 'module_admin.service.login_service.ExternalLoginService'>
+
+  File "E:\lanbu2025\ruoyi-fastapi-backend\module_admin\service\login_service.py", line 513, in login_to_external_system
+    base_url = AppConfig.imgest_url  # 从环境变量获取
+               └ AppSettings(app_env='dev', app_name='RuoYi-FastAPI', app_root_path='/dev-api', app_host='0.0.0.0', app_port=9099, app_version...
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\pydantic\main.py", line 991, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+
+AttributeError: 'AppSettings' object has no attribute 'imgest_url'
+2025-08-04 15:28:37.844 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 15:28:37.844 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 15:28:42.823 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 15:28:42.824 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 15:28:42.874 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 15:28:42.874 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 15:28:42.894 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 15:28:43.096 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 15:28:43.163 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 15:28:43.163 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 15:28:43.385 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 15:28:43.386 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 15:28:48.888 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 15:28:48.890 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 15:28:48.944 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 15:28:48.945 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 15:28:48.960 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 15:28:49.103 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 15:28:49.152 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 15:28:49.152 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 15:30:38.540 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 15:30:38.540 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 15:30:47.779 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 15:30:47.781 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 15:30:47.823 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 15:30:47.824 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 15:30:47.835 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 15:30:47.958 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 15:30:47.997 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 15:30:47.997 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 15:37:31.515 | 7f87728f1d3a49359b3aa40de171542d | ERROR    | module_admin.annotation.log_annotation:wrapper:129 - name 'os' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\multiprocessing\spawn.py", line 116, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 296
+               │     └ 3
+               └ <function _main at 0x000002059037F400>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\multiprocessing\spawn.py", line 129, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 296
+           │    └ <function BaseProcess._bootstrap at 0x00000205902CE4D0>
+           └ <SpawnProcess name='SpawnProcess-1' parent=24496 started>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x00000205902CDB40>
+    └ <SpawnProcess name='SpawnProcess-1' parent=24496 started>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {'config': <uvicorn.config.Config object at 0x00000205903A1600>, 'target': <bound method Server.run of <uvicorn.server.Server...
+    │    │        │    │        └ <SpawnProcess name='SpawnProcess-1' parent=24496 started>
+    │    │        │    └ ()
+    │    │        └ <SpawnProcess name='SpawnProcess-1' parent=24496 started>
+    │    └ <function subprocess_started at 0x0000020592752830>
+    └ <SpawnProcess name='SpawnProcess-1' parent=24496 started>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+    │              └ [<socket.socket fd=2176, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('0.0.0.0', 9099)>]
+    └ <bound method Server.run of <uvicorn.server.Server object at 0x00000205903A1720>>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ [<socket.socket fd=2176, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('0.0.0.0', 9099)>]
+           │       │   │    └ <function Server.serve at 0x0000020592733130>
+           │       │   └ <uvicorn.server.Server object at 0x00000205903A1720>
+           │       └ <function run at 0x00000205903920E0>
+           └ <module 'asyncio' from 'D:\\Andaco\\anaconda3\\envs\\ruoyi\\lib\\asyncio\\__init__.py'>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+           │    │                  └ <coroutine object Server.serve at 0x00000205B7818430>
+           │    └ <function BaseEventLoop.run_until_complete at 0x0000020591F9FB50>
+           └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\base_events.py", line 636, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x0000020591F9FAC0>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\base_events.py", line 603, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x0000020591FA1630>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\base_events.py", line 1909, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000020591EECD30>
+    └ <Handle Task.task_wakeup(<Future finished result=None>)>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.task_wakeup(<Future finished result=None>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.task_wakeup(<Future finished result=None>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.task_wakeup(<Future finished result=None>)>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\uvicorn\protocols\http\httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+                   └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x00000205926BBF40>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x00000205B8...
+                 │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x0000020...
+                 │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+                 │    └ <fastapi.applications.FastAPI object at 0x00000205903A19C0>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x00000205926BBF40>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x00000205B8...
+                           │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x0000020...
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x00000205B8...
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x0000020...
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x00000205B8941F00>
+          └ <fastapi.applications.FastAPI object at 0x00000205903A19C0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x00000205B8965090>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x0000020...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <middlewares.trace_middleware.middle.TraceASGIMiddleware object at 0x00000205B8942050>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x00000205B8941F00>
+
+  File "E:\lanbu2025\ruoyi-fastapi-backend\middlewares\trace_middleware\middle.py", line 47, in __call__
+    await self.app(scope, handle_outgoing_receive, handle_outgoing_request)
+          │    │   │      │                        └ <function TraceASGIMiddleware.__call__.<locals>.handle_outgoing_request at 0x00000205B8A5B0A0>
+          │    │   │      └ <function RequestResponseCycle.receive at 0x00000205B8A5B250>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <starlette.middleware.gzip.GZipMiddleware object at 0x00000205B8942080>
+          └ <middlewares.trace_middleware.middle.TraceASGIMiddleware object at 0x00000205B8942050>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\gzip.py", line 29, in __call__
+    await responder(scope, receive, send)
+          │         │      │        └ <function TraceASGIMiddleware.__call__.<locals>.handle_outgoing_request at 0x00000205B8A5B0A0>
+          │         │      └ <function RequestResponseCycle.receive at 0x00000205B8A5B250>
+          │         └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          └ <starlette.middleware.gzip.GZipResponder object at 0x00000205B8AC0EB0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\gzip.py", line 130, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <function TraceASGIMiddleware.__call__.<locals>.handle_outgoing_request at 0x00000205B8A5B0A0>
+                           │      └ <function RequestResponseCycle.receive at 0x00000205B8A5B250>
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\gzip.py", line 46, in __call__
+    await self.app(scope, receive, self.send_with_compression)
+          │    │   │      │        │    └ <function IdentityResponder.send_with_compression at 0x00000205B5059FC0>
+          │    │   │      │        └ <starlette.middleware.gzip.GZipResponder object at 0x00000205B8AC0EB0>
+          │    │   │      └ <function RequestResponseCycle.receive at 0x00000205B8A5B250>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <starlette.middleware.cors.CORSMiddleware object at 0x00000205B89420E0>
+          └ <starlette.middleware.gzip.GZipResponder object at 0x00000205B8AC0EB0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+          │    │               │      │        │                     └ Headers({'x-forwarded-host': 'localhost', 'x-forwarded-proto': 'http', 'x-forwarded-port': '80', 'x-forwarded-for': '127.0.0....
+          │    │               │      │        └ <bound method IdentityResponder.send_with_compression of <starlette.middleware.gzip.GZipResponder object at 0x00000205B8AC0EB0>>
+          │    │               │      └ <function RequestResponseCycle.receive at 0x00000205B8A5B250>
+          │    │               └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <function CORSMiddleware.simple_response at 0x00000205B5059A20>
+          └ <starlette.middleware.cors.CORSMiddleware object at 0x00000205B89420E0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\cors.py", line 144, in simple_response
+    await self.app(scope, receive, send)
+          │    │   │      │        └ functools.partial(<bound method CORSMiddleware.send of <starlette.middleware.cors.CORSMiddleware object at 0x00000205B89420E0...
+          │    │   │      └ <function RequestResponseCycle.receive at 0x00000205B8A5B250>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x00000205B8942110>
+          └ <starlette.middleware.cors.CORSMiddleware object at 0x00000205B89420E0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ functools.partial(<bound method CORSMiddleware.send of <starlette.middleware.cors.CORSMiddleware object at 0x00000205B89420E0...
+          │                            │    │    │     │      └ <function RequestResponseCycle.receive at 0x00000205B8A5B250>
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │                            │    │    └ <starlette.requests.Request object at 0x00000205B8AC0D60>
+          │                            │    └ <fastapi.routing.APIRouter object at 0x00000205B755A320>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x00000205B8942110>
+          └ <function wrap_app_handling_exceptions at 0x000002059371A050>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000205B8A5A950>
+          │   │      └ <function RequestResponseCycle.receive at 0x00000205B8A5B250>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          └ <fastapi.routing.APIRouter object at 0x00000205B755A320>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000205B8A5A950>
+          │    │                │      └ <function RequestResponseCycle.receive at 0x00000205B8A5B250>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x00000205B755A320>>
+          └ <fastapi.routing.APIRouter object at 0x00000205B755A320>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000205B8A5A950>
+          │     │      │      └ <function RequestResponseCycle.receive at 0x00000205B8A5B250>
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │     └ <function Route.handle at 0x000002059371B640>
+          └ APIRoute(path='/login', name='login', methods=['POST'])
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000205B8A5A950>
+          │    │   │      └ <function RequestResponseCycle.receive at 0x00000205B8A5B250>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <function request_response.<locals>.app at 0x00000205B7580700>
+          └ APIRoute(path='/login', name='login', methods=['POST'])
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 78, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000205B8A5A950>
+          │                            │    │        │      └ <function RequestResponseCycle.receive at 0x00000205B8A5B250>
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │                            │    └ <starlette.requests.Request object at 0x00000205B8AC1ED0>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x00000205B8A5A5F0>
+          └ <function wrap_app_handling_exceptions at 0x000002059371A050>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000205B8A5B130>
+          │   │      └ <function RequestResponseCycle.receive at 0x00000205B8A5B250>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          └ <function request_response.<locals>.app.<locals>.app at 0x00000205B8A5A5F0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 75, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x00000205B8AC1ED0>
+                     └ <function get_request_handler.<locals>.app at 0x00000205B75805E0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\fastapi\routing.py", line 302, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x00000205937351B0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\fastapi\routing.py", line 213, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'form_data': <module_admin.service.login_service.CustomOAuth2PasswordRequestForm object at 0x00000205B8AC24A0>, 'query_db': ...
+                 │         └ <function login at 0x00000205B6CD4670>
+                 └ Dependant(path_params=[], query_params=[], header_params=[], cookie_params=[], body_params=[], dependencies=[Dependant(path_p...
+
+> File "E:\lanbu2025\ruoyi-fastapi-backend\module_admin\annotation\log_annotation.py", line 121, in wrapper
+    result = await func(*args, **kwargs)
+                   │     │       └ {'form_data': <module_admin.service.login_service.CustomOAuth2PasswordRequestForm object at 0x00000205B8AC24A0>, 'query_db': ...
+                   │     └ ()
+                   └ <function login at 0x00000205B6CD45E0>
+
+  File "E:\lanbu2025\ruoyi-fastapi-backend\module_admin\controller\login_controller.py", line 42, in login
+    result = await LoginService.authenticate_user(request, query_db, user)
+                   │            │                 │        │         └ UserLogin(user_name='cs2', password='123456', code='', uuid='', login_info={'ipaddr': '127.0.0.1', 'loginLocation': '内网IP', '...
+                   │            │                 │        └ <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x00000205B8AC2380>
+                   │            │                 └ <starlette.requests.Request object at 0x00000205B8AC1ED0>
+                   │            └ <classmethod(<function LoginService.authenticate_user at 0x00000205B67C5F30>)>
+                   └ <class 'module_admin.service.login_service.LoginService'>
+
+  File "E:\lanbu2025\ruoyi-fastapi-backend\module_admin\service\login_service.py", line 132, in authenticate_user
+    external_cookie = await ExternalLoginService.login_to_external_system(
+                            │                    └ <staticmethod(<function ExternalLoginService.login_to_external_system at 0x00000205B67C65F0>)>
+                            └ <class 'module_admin.service.login_service.ExternalLoginService'>
+
+  File "E:\lanbu2025\ruoyi-fastapi-backend\module_admin\service\login_service.py", line 513, in login_to_external_system
+    base_url = os.getenv('IMGEST_URL')  # 从环境变量获取
+
+NameError: name 'os' is not defined
+2025-08-04 15:37:36.344 | 047007263e214f4b9254823a388574a6 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为3c02eaeb-6ae5-4426-a8fe-a77dff8736d0的会话获取图片验证码成功
+2025-08-04 15:37:37.897 | f70173423f6147b7bf035d24dd744776 | ERROR    | module_admin.annotation.log_annotation:wrapper:129 - name 'os' is not defined
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\multiprocessing\spawn.py", line 116, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 296
+               │     └ 3
+               └ <function _main at 0x000002059037F400>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\multiprocessing\spawn.py", line 129, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 296
+           │    └ <function BaseProcess._bootstrap at 0x00000205902CE4D0>
+           └ <SpawnProcess name='SpawnProcess-1' parent=24496 started>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x00000205902CDB40>
+    └ <SpawnProcess name='SpawnProcess-1' parent=24496 started>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {'config': <uvicorn.config.Config object at 0x00000205903A1600>, 'target': <bound method Server.run of <uvicorn.server.Server...
+    │    │        │    │        └ <SpawnProcess name='SpawnProcess-1' parent=24496 started>
+    │    │        │    └ ()
+    │    │        └ <SpawnProcess name='SpawnProcess-1' parent=24496 started>
+    │    └ <function subprocess_started at 0x0000020592752830>
+    └ <SpawnProcess name='SpawnProcess-1' parent=24496 started>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+    │              └ [<socket.socket fd=2176, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('0.0.0.0', 9099)>]
+    └ <bound method Server.run of <uvicorn.server.Server object at 0x00000205903A1720>>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ [<socket.socket fd=2176, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('0.0.0.0', 9099)>]
+           │       │   │    └ <function Server.serve at 0x0000020592733130>
+           │       │   └ <uvicorn.server.Server object at 0x00000205903A1720>
+           │       └ <function run at 0x00000205903920E0>
+           └ <module 'asyncio' from 'D:\\Andaco\\anaconda3\\envs\\ruoyi\\lib\\asyncio\\__init__.py'>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+           │    │                  └ <coroutine object Server.serve at 0x00000205B7818430>
+           │    └ <function BaseEventLoop.run_until_complete at 0x0000020591F9FB50>
+           └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\base_events.py", line 636, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x0000020591F9FAC0>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\base_events.py", line 603, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x0000020591FA1630>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\base_events.py", line 1909, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x0000020591EECD30>
+    └ <Handle Task.task_wakeup(<Future finished result=None>)>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.task_wakeup(<Future finished result=None>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.task_wakeup(<Future finished result=None>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.task_wakeup(<Future finished result=None>)>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\uvicorn\protocols\http\httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+                   └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x00000205926BBF40>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x00000205B8...
+                 │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x0000020...
+                 │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+                 │    └ <fastapi.applications.FastAPI object at 0x00000205903A19C0>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x00000205926BBF40>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x00000205B8...
+                           │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x0000020...
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x00000205B8...
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x0000020...
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x00000205B8941F00>
+          └ <fastapi.applications.FastAPI object at 0x00000205903A19C0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x00000205B8A5A5F0>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.httptools_impl.RequestResponseCycle object at 0x0000020...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <middlewares.trace_middleware.middle.TraceASGIMiddleware object at 0x00000205B8942050>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x00000205B8941F00>
+
+  File "E:\lanbu2025\ruoyi-fastapi-backend\middlewares\trace_middleware\middle.py", line 47, in __call__
+    await self.app(scope, handle_outgoing_receive, handle_outgoing_request)
+          │    │   │      │                        └ <function TraceASGIMiddleware.__call__.<locals>.handle_outgoing_request at 0x00000205B8A5B130>
+          │    │   │      └ <function RequestResponseCycle.receive at 0x00000205B8A5A8C0>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <starlette.middleware.gzip.GZipMiddleware object at 0x00000205B8942080>
+          └ <middlewares.trace_middleware.middle.TraceASGIMiddleware object at 0x00000205B8942050>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\gzip.py", line 29, in __call__
+    await responder(scope, receive, send)
+          │         │      │        └ <function TraceASGIMiddleware.__call__.<locals>.handle_outgoing_request at 0x00000205B8A5B130>
+          │         │      └ <function RequestResponseCycle.receive at 0x00000205B8A5A8C0>
+          │         └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          └ <starlette.middleware.gzip.GZipResponder object at 0x00000205B8B39A80>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\gzip.py", line 130, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <function TraceASGIMiddleware.__call__.<locals>.handle_outgoing_request at 0x00000205B8A5B130>
+                           │      └ <function RequestResponseCycle.receive at 0x00000205B8A5A8C0>
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\gzip.py", line 46, in __call__
+    await self.app(scope, receive, self.send_with_compression)
+          │    │   │      │        │    └ <function IdentityResponder.send_with_compression at 0x00000205B5059FC0>
+          │    │   │      │        └ <starlette.middleware.gzip.GZipResponder object at 0x00000205B8B39A80>
+          │    │   │      └ <function RequestResponseCycle.receive at 0x00000205B8A5A8C0>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <starlette.middleware.cors.CORSMiddleware object at 0x00000205B89420E0>
+          └ <starlette.middleware.gzip.GZipResponder object at 0x00000205B8B39A80>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+          │    │               │      │        │                     └ Headers({'x-forwarded-host': 'localhost', 'x-forwarded-proto': 'http', 'x-forwarded-port': '80', 'x-forwarded-for': '127.0.0....
+          │    │               │      │        └ <bound method IdentityResponder.send_with_compression of <starlette.middleware.gzip.GZipResponder object at 0x00000205B8B39A80>>
+          │    │               │      └ <function RequestResponseCycle.receive at 0x00000205B8A5A8C0>
+          │    │               └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <function CORSMiddleware.simple_response at 0x00000205B5059A20>
+          └ <starlette.middleware.cors.CORSMiddleware object at 0x00000205B89420E0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\cors.py", line 144, in simple_response
+    await self.app(scope, receive, send)
+          │    │   │      │        └ functools.partial(<bound method CORSMiddleware.send of <starlette.middleware.cors.CORSMiddleware object at 0x00000205B89420E0...
+          │    │   │      └ <function RequestResponseCycle.receive at 0x00000205B8A5A8C0>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x00000205B8942110>
+          └ <starlette.middleware.cors.CORSMiddleware object at 0x00000205B89420E0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ functools.partial(<bound method CORSMiddleware.send of <starlette.middleware.cors.CORSMiddleware object at 0x00000205B89420E0...
+          │                            │    │    │     │      └ <function RequestResponseCycle.receive at 0x00000205B8A5A8C0>
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │                            │    │    └ <starlette.requests.Request object at 0x00000205B8B3A290>
+          │                            │    └ <fastapi.routing.APIRouter object at 0x00000205B755A320>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x00000205B8942110>
+          └ <function wrap_app_handling_exceptions at 0x000002059371A050>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000205B8B709D0>
+          │   │      └ <function RequestResponseCycle.receive at 0x00000205B8A5A8C0>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          └ <fastapi.routing.APIRouter object at 0x00000205B755A320>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000205B8B709D0>
+          │    │                │      └ <function RequestResponseCycle.receive at 0x00000205B8A5A8C0>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x00000205B755A320>>
+          └ <fastapi.routing.APIRouter object at 0x00000205B755A320>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000205B8B709D0>
+          │     │      │      └ <function RequestResponseCycle.receive at 0x00000205B8A5A8C0>
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │     └ <function Route.handle at 0x000002059371B640>
+          └ APIRoute(path='/login', name='login', methods=['POST'])
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000205B8B709D0>
+          │    │   │      └ <function RequestResponseCycle.receive at 0x00000205B8A5A8C0>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │    └ <function request_response.<locals>.app at 0x00000205B7580700>
+          └ APIRoute(path='/login', name='login', methods=['POST'])
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 78, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000205B8B709D0>
+          │                            │    │        │      └ <function RequestResponseCycle.receive at 0x00000205B8A5A8C0>
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          │                            │    └ <starlette.requests.Request object at 0x00000205B8B39750>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x00000205B8B244C0>
+          └ <function wrap_app_handling_exceptions at 0x000002059371A050>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000205B8B24430>
+          │   │      └ <function RequestResponseCycle.receive at 0x00000205B8A5A8C0>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('192.168.10.69', 9099),...
+          └ <function request_response.<locals>.app.<locals>.app at 0x00000205B8B244C0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\starlette\routing.py", line 75, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x00000205B8B39750>
+                     └ <function get_request_handler.<locals>.app at 0x00000205B75805E0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\fastapi\routing.py", line 302, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x00000205937351B0>
+
+  File "D:\Andaco\anaconda3\envs\ruoyi\lib\site-packages\fastapi\routing.py", line 213, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'form_data': <module_admin.service.login_service.CustomOAuth2PasswordRequestForm object at 0x00000205B8D5B520>, 'query_db': ...
+                 │         └ <function login at 0x00000205B6CD4670>
+                 └ Dependant(path_params=[], query_params=[], header_params=[], cookie_params=[], body_params=[], dependencies=[Dependant(path_p...
+
+> File "E:\lanbu2025\ruoyi-fastapi-backend\module_admin\annotation\log_annotation.py", line 121, in wrapper
+    result = await func(*args, **kwargs)
+                   │     │       └ {'form_data': <module_admin.service.login_service.CustomOAuth2PasswordRequestForm object at 0x00000205B8D5B520>, 'query_db': ...
+                   │     └ ()
+                   └ <function login at 0x00000205B6CD45E0>
+
+  File "E:\lanbu2025\ruoyi-fastapi-backend\module_admin\controller\login_controller.py", line 42, in login
+    result = await LoginService.authenticate_user(request, query_db, user)
+                   │            │                 │        │         └ UserLogin(user_name='cs2', password='123456', code='', uuid='', login_info={'ipaddr': '127.0.0.1', 'loginLocation': '内网IP', '...
+                   │            │                 │        └ <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x00000205B8D5B040>
+                   │            │                 └ <starlette.requests.Request object at 0x00000205B8B39750>
+                   │            └ <classmethod(<function LoginService.authenticate_user at 0x00000205B67C5F30>)>
+                   └ <class 'module_admin.service.login_service.LoginService'>
+
+  File "E:\lanbu2025\ruoyi-fastapi-backend\module_admin\service\login_service.py", line 132, in authenticate_user
+    external_cookie = await ExternalLoginService.login_to_external_system(
+                            │                    └ <staticmethod(<function ExternalLoginService.login_to_external_system at 0x00000205B67C65F0>)>
+                            └ <class 'module_admin.service.login_service.ExternalLoginService'>
+
+  File "E:\lanbu2025\ruoyi-fastapi-backend\module_admin\service\login_service.py", line 513, in login_to_external_system
+    base_url = os.getenv('IMGEST_URL')  # 从环境变量获取
+
+NameError: name 'os' is not defined
+2025-08-04 15:38:27.195 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 15:38:27.196 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 15:38:32.429 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 15:38:32.430 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 15:38:32.478 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 15:38:32.478 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 15:38:32.488 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 15:38:32.650 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 15:38:32.706 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 15:38:32.706 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 15:38:45.951 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 15:38:45.952 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 15:38:51.199 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 15:38:51.201 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 15:38:51.253 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 15:38:51.254 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 15:38:51.266 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 15:38:51.424 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 15:38:51.471 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 15:38:51.472 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 15:39:01.975 | a909296bd0cb4b2bae3137fa0f64e5fc | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为597fcf87-2240-4742-896d-a22685716df3的会话获取图片验证码成功
+2025-08-04 15:39:04.089 | cab617868b6043459bf4eee4d0eb17e5 | ERROR    | module_admin.service.login_service:login_to_external_system:559 - 外部系统登录失败: name 'requests' is not defined
+2025-08-04 15:39:04.090 | cab617868b6043459bf4eee4d0eb17e5 | WARNING  | module_admin.service.login_service:authenticate_user:142 - 用户 cs2 外部系统登录失败
+2025-08-04 15:39:04.275 | cab617868b6043459bf4eee4d0eb17e5 | INFO     | module_admin.service.user_service:edit_user_services:303 - MongoDB部门更新成功: cs2 -> None
+2025-08-04 15:39:04.276 | cab617868b6043459bf4eee4d0eb17e5 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 15:39:04.384 | 050f47e525e442d09c2f352a2037dd9e | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 15:39:04.783 | dac05e8353f649798a8cc45cae96f740 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 15:42:10.932 | 8faa612099264493be5439d44c8412ad | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 15:42:13.048 | 7146dbf8a40046e1bc3d8c0fcaed1d29 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为ad4c1ea4-468c-4303-8c65-31d0480034f9的会话获取图片验证码成功
+2025-08-04 15:42:54.698 | a05a4b796efe4e96a2d589d51dd74c38 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为f8a30efb-b43d-49b6-8cad-d5ad94903115的会话获取图片验证码成功
+2025-08-04 15:43:01.041 | 5ea69c2ab7e047a18e7c9558b3ea23ad | ERROR    | module_admin.service.login_service:login_to_external_system:559 - 外部系统登录失败: name 'requests' is not defined
+2025-08-04 15:43:01.042 | 5ea69c2ab7e047a18e7c9558b3ea23ad | WARNING  | module_admin.service.login_service:authenticate_user:142 - 用户 cs2 外部系统登录失败
+2025-08-04 15:43:01.152 | 5ea69c2ab7e047a18e7c9558b3ea23ad | INFO     | module_admin.service.user_service:edit_user_services:303 - MongoDB部门更新成功: cs2 -> None
+2025-08-04 15:43:01.152 | 5ea69c2ab7e047a18e7c9558b3ea23ad | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 15:43:01.194 | a4b1618dc6fb40ecbf3ab0868793a310 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 15:43:01.529 | 57c0cf1793704e32be0427d5aad643bd | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 15:51:00.071 | 26f847c7f2904ff78f72766d49094540 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 15:51:00.317 | 9fe140f7e76d4e8da9484ece026c33af | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 15:51:35.828 | 55c7907c3e77476bbfdbfb151c5f0887 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为1b6413b6-7b41-4fbc-aee7-0e1a6101a275的会话获取图片验证码成功
+2025-08-04 15:51:59.244 | 391c251067054da2b81359999678918e | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为93ce08e8-22b5-4d43-a29d-8e8011f57c4a的会话获取图片验证码成功
+2025-08-04 15:52:06.950 | 8460a5b9e03745868092a5f4f6945e6b | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为70720bb2-c5b0-40d2-a606-8d65f459af3d的会话获取图片验证码成功
+2025-08-04 15:57:10.152 | 1c85dd4cd61843a3a2eaf767886a4482 | ERROR    | module_admin.service.login_service:login_to_external_system:559 - 外部系统登录失败: name 'requests' is not defined
+2025-08-04 15:57:10.153 | 1c85dd4cd61843a3a2eaf767886a4482 | WARNING  | module_admin.service.login_service:authenticate_user:142 - 用户 cs2 外部系统登录失败
+2025-08-04 15:57:10.243 | 1c85dd4cd61843a3a2eaf767886a4482 | INFO     | module_admin.service.user_service:edit_user_services:303 - MongoDB部门更新成功: cs2 -> None
+2025-08-04 15:57:10.244 | 1c85dd4cd61843a3a2eaf767886a4482 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 15:57:10.287 | 2f7d8422d36241a8bfb9c56682d13b62 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 15:57:10.321 | bb2bd9b408df4f9d8df5e26b2c2b05e7 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 15:57:37.383 | d90826773e1b48b99e5883cf628aae1d | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 15:57:59.224 | e01534f8d51d47bc8e066125903f06c6 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为af359f31-d291-4329-909d-d37c6cbb15d1的会话获取图片验证码成功
+2025-08-04 15:58:30.465 | ef3baf68c7ed4ed58f503e9f0b39eda3 | ERROR    | module_admin.service.login_service:login_to_external_system:559 - 外部系统登录失败: name 'requests' is not defined
+2025-08-04 15:58:30.466 | ef3baf68c7ed4ed58f503e9f0b39eda3 | WARNING  | module_admin.service.login_service:authenticate_user:142 - 用户 admin 外部系统登录失败
+2025-08-04 15:58:30.551 | ef3baf68c7ed4ed58f503e9f0b39eda3 | INFO     | module_admin.service.user_service:edit_user_services:307 - 未找到用户 admin 的 users 记录
+2025-08-04 15:58:30.552 | ef3baf68c7ed4ed58f503e9f0b39eda3 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 15:58:30.620 | c5dce990637e4ce9a569584e1b346f85 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 15:58:30.658 | e69efa574bef4505b1705880621a78ad | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 15:59:12.190 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 15:59:12.190 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 15:59:45.661 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 15:59:45.662 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 15:59:45.712 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 15:59:45.713 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 15:59:45.723 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 15:59:45.849 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 15:59:45.896 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 15:59:45.897 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 16:15:00.900 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 16:15:00.901 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 16:15:12.197 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 16:15:12.198 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 16:15:12.258 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 16:15:12.258 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 16:15:12.269 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 16:15:12.458 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 16:15:12.508 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 16:15:12.509 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 16:17:38.099 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 16:17:38.100 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 16:17:38.152 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 16:17:38.153 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 16:17:38.163 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 16:17:38.308 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 16:17:38.376 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 16:17:38.377 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 16:39:38.709 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 16:39:38.710 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 16:39:57.223 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 16:39:57.224 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 16:39:57.281 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 16:39:57.281 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 16:39:57.297 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 16:39:57.480 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 16:39:57.522 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 16:39:57.523 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 16:42:17.470 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 16:42:17.471 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 16:59:54.177 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 16:59:54.178 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 16:59:54.236 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 16:59:54.237 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 16:59:54.254 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 16:59:54.390 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 16:59:54.429 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 16:59:54.429 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 17:00:21.008 | ed3b26aa1efa4c48b93a8fe50067c820 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为58aabbb0-d3db-45e4-a01b-bd08a46421f2的会话获取图片验证码成功
+2025-08-04 17:00:30.069 | cb57b75829004ad1847fbd3ed78695f3 | WARNING  | module_admin.service.login_service:authenticate_user:98 - 用户不存在
+2025-08-04 17:00:30.070 | cb57b75829004ad1847fbd3ed78695f3 | WARNING  | module_admin.annotation.log_annotation:wrapper:123 - 用户不存在
+2025-08-04 17:00:36.824 | 5b5ed2c7823f494d96ce37537c246856 | INFO     | module_admin.service.user_service:edit_user_services:307 - 未找到用户 admin 的 users 记录
+2025-08-04 17:00:36.825 | 5b5ed2c7823f494d96ce37537c246856 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 17:00:36.878 | 2de5269524c940c7bc70ca4aa9badb0d | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:00:36.917 | e5873cdf3a974bc494cf2b503172c688 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:00:47.558 | e3fd130e43e14248969afb692968b18a | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 17:00:47.608 | 44c65027904b40f2a1f06f05ede43362 | INFO     | module_admin.controller.user_controller:get_system_dept_tree:50 - 获取成功
+2025-08-04 17:00:47.627 | a7c2a654027642dd860c55cc0a44145c | INFO     | module_admin.controller.config_controller:query_system_config:106 - 获取成功
+2025-08-04 17:00:47.636 | eec48e665558408b9f313c969e9bba15 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 17:00:47.647 | 0183d109cfe34e978065c0bc3caf16b8 | INFO     | module_admin.controller.user_controller:get_system_user_list:68 - 获取成功
+2025-08-04 17:04:08.964 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 17:04:08.965 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 17:04:13.390 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 17:04:13.391 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 17:04:13.432 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 17:04:13.432 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 17:04:13.443 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 17:04:13.573 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 17:04:13.607 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 17:04:13.607 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 17:04:21.652 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 17:04:21.653 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 17:04:26.139 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 17:04:26.141 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 17:04:26.185 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 17:04:26.185 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 17:04:26.196 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 17:04:26.319 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 17:04:26.354 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 17:04:26.355 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 17:04:31.195 | 179e6b94e967451591c9f8d017d89d64 | INFO     | module_admin.controller.user_controller:query_detail_system_user:233 - 获取user_id为155的信息成功
+2025-08-04 17:04:37.226 | c069d5a70d5d462fa8bc05b1c245a99b | INFO     | module_admin.service.user_service:edit_user_services:304 - MongoDB部门更新成功: cs2 -> 202
+2025-08-04 17:04:37.227 | c069d5a70d5d462fa8bc05b1c245a99b | INFO     | module_admin.controller.user_controller:edit_system_user:124 - 更新成功
+2025-08-04 17:04:37.337 | 9b74cf13b13c4564a9a5efdb04283f80 | INFO     | module_admin.controller.user_controller:get_system_user_list:68 - 获取成功
+2025-08-04 17:04:46.898 | 20806ef16a0547f7a7e8d83003fed7eb | INFO     | module_admin.controller.user_controller:query_detail_system_user:233 - 获取user_id为155的信息成功
+2025-08-04 17:04:50.896 | 8ca7c126983f476fac1d02af8a6a0b64 | INFO     | module_admin.service.user_service:edit_user_services:304 - MongoDB部门更新成功: cs2 -> 203
+2025-08-04 17:04:50.897 | 8ca7c126983f476fac1d02af8a6a0b64 | INFO     | module_admin.controller.user_controller:edit_system_user:124 - 更新成功
+2025-08-04 17:04:50.987 | 05e22b89526d4ee8b1cd8e0e9e46d717 | INFO     | module_admin.controller.user_controller:get_system_user_list:68 - 获取成功
+2025-08-04 17:05:02.913 | 6acc097f63694cef814c3bb4c7f6682f | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 17:05:03.726 | 669e36d10b554b60858b2a638afd0400 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为08485ad2-bbd8-4ae9-8596-1ba86556187f的会话获取图片验证码成功
+2025-08-04 17:05:09.472 | ebc29f8fa4bf4a68a37ad2a8b5cda220 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 17:05:09.517 | 4111cea9b02f4e8bb599eeeb3740b82a | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:05:09.553 | 8612748ad9834742a826215755ee52d9 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:06:49.089 | d5f53593cc2f43c1ab4e5ba19e3f44a5 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:06:49.319 | 226c06f71f5646fe9b7fb5360a3d23c4 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:07:38.638 | c8b3dea6fb9b43e2acce98982b1fe74d | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为049cb2e7-c75f-4ba2-8e65-ea596639676f的会话获取图片验证码成功
+2025-08-04 17:07:46.851 | 858906927b984046a19ad5e11f6cb50f | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 17:07:46.905 | eef21cc8839f4407aa8133f8fa60ab91 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:07:46.958 | 39746837f786452d931b9c542db5acaa | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:07:55.831 | f9ac216ade624395b4c1b72a82502e55 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 17:07:55.951 | 9eda4293f6a7461392ccccf5d4d97a17 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 17:07:55.962 | 45572b5422394dd8b75449d271ded6aa | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 17:08:00.401 | 06b1dc0003024d50a1a51dee39fd182b | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2000的信息成功
+2025-08-04 17:08:00.416 | 8564b40420d344378275d14a71804a88 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 17:08:16.870 | 705814bdd8ec40cd97b8e93745beb25a | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 17:08:16.960 | 84a2740e6a014c95bf4d7b95e3bd2c67 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 17:08:19.612 | 11ac86529ee94457903cd7337cd1e033 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:08:19.747 | fa0c7a8dfdc34fa489cfe22b0a6562e9 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:08:21.720 | f79ce83c87f4473c94b88e37a3fedf11 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 17:08:21.728 | 859bbc8b24814eb78b1e878a207fbe2d | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 17:08:21.740 | 7485185c61ef4de8adca7b339b2cc433 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 17:08:49.893 | d0cfcf953de84906a5e68c11ae247d38 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2000的信息成功
+2025-08-04 17:08:49.901 | 96fbce5fd956461c89f445bfafaa742c | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 17:09:06.404 | 430328010b8a43f088b84e798e6646ae | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 17:09:06.488 | bb4dcf1ca96240ccbaae4f80d0d30144 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 17:09:09.470 | 9a83dfd3a15d45f1b4d505a522e18223 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:09:09.582 | c673b68441574b1daa8ce2c7bb5bad3b | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:09:11.583 | 56d0d6aff05b43b9884d05d2f0aae285 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 17:09:11.589 | 2378d56cbc0542ed9344e8ecb0a419bb | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 17:09:11.595 | f923d64b1e4b450cbd44746ada13bd0c | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 17:09:41.829 | d62ca4a25ae847ed8969b55c16e17a93 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 17:10:41.503 | fb18cf8812c14d11aa189b2b5e48b866 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:10:41.653 | cd27e1bb959244d48713284214c1fc7a | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:11:07.310 | db657a0c06184400b724bcfb4a0c3f0d | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 17:11:08.557 | 041d96b7ed094d7894cd8099b9341b27 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为d87ecefe-a1d0-4877-bc5c-cd00e426da7e的会话获取图片验证码成功
+2025-08-04 17:11:19.189 | 5a900ae7c72a4ebd83b7ec175ca640a8 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 17:11:19.234 | c710c57457104332bd67044bdd07caa2 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:11:19.270 | 6d923cdd525145ab94ecdb499087ac56 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:11:42.251 | 41109c6f1b2e4fd186e90ba204955cc2 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 17:11:42.264 | 74a38af1a8914653ae9a1caa482200c4 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 17:11:42.266 | 440e510c3e544bf288bbef1e507143bd | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 17:11:53.668 | 5391c6fd206e441d8b7c31339bb2a13d | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 17:12:53.219 | 8685fa28a6044ac294d04bbefe872286 | INFO     | module_admin.controller.menu_controller:add_system_menu:75 - 新增成功
+2025-08-04 17:12:53.301 | 584b3209f2c14cfe9f6be581f84a9dee | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 17:12:56.136 | 94bb54b0c6eb442aa4f5c8d9f35bdbc2 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:12:56.230 | e27cf9a841864277b65c54238f65157f | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:12:57.514 | c721f5d12489428b972856461de7a292 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 17:12:57.523 | 763e403242af43f783b5446f4dc15fe9 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 17:12:57.534 | 1610795644e2471ca68d96451dd143b7 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 17:13:05.760 | 1541f84dbc25483eb5c39cadc1c3b81e | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 17:13:07.034 | c2ca0be74e924568920fbd1159fda955 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为6157f7d6-3809-4634-86f2-c11f948eabc3的会话获取图片验证码成功
+2025-08-04 17:13:16.911 | 8a92f7ccc9394889b9c240ec73789d26 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 17:13:16.968 | 2bf16a27f18f4656bf7f7260b17a2095 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:13:17.001 | 23b8b11163634492b4dca32dab1ba243 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:13:32.093 | 704ae7a6d01b49e7a97463cd7eb4fe07 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为0b9192dd-f168-43cc-9b48-343d14c3efbb的会话获取图片验证码成功
+2025-08-04 17:13:38.472 | 715d1c6fc70846429c15a32ad78fc0de | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 17:13:38.544 | 4dc9727340974c5dbaf637b6d2934943 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:13:38.584 | 180000fc932d4d02bd80e7a185910b5d | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:13:41.771 | 2ad448eb715143eb92c6cec5b5c90f1e | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 17:13:41.788 | 66ab38d6210c472593e23fd06d69a13a | INFO     | module_admin.controller.role_controller:get_system_role_list:53 - 获取成功
+2025-08-04 17:13:48.549 | c95cb3ceaff1461ebb8e7bf41c44b4bb | INFO     | module_admin.controller.role_controller:query_detail_system_role:159 - 获取role_id为101的信息成功
+2025-08-04 17:13:48.566 | 0a0547984ef6423691d15ba615faa761 | INFO     | module_admin.controller.role_controller:get_system_role_dept_tree:36 - 获取成功
+2025-08-04 17:13:52.258 | 211d63dae6c04dfeace0ac67a5e1ebd5 | INFO     | module_admin.controller.menu_controller:get_system_role_menu_tree:41 - 获取成功
+2025-08-04 17:13:52.261 | dae98b26c5be49bbbb2b2f3736970c93 | INFO     | module_admin.controller.role_controller:query_detail_system_role:159 - 获取role_id为101的信息成功
+2025-08-04 17:13:55.541 | b0870693e25e407196ee40664dded7eb | INFO     | module_admin.controller.role_controller:edit_system_role:93 - 更新成功
+2025-08-04 17:13:55.626 | 45fdfe05aded4c3b9e54d6e7b9364d20 | INFO     | module_admin.controller.role_controller:get_system_role_list:53 - 获取成功
+2025-08-04 17:14:00.385 | 4f967ec9b7664c5b89ed1513cadb6cff | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:14:00.476 | 3a2fdf7ebf4c4e3d8bec1fe8588c3b6b | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:14:04.859 | 52a8b41f28dc4f0c99904fea51397175 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:14:05.006 | 226634c63b8147ebb6e80db143317cac | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:36:02.594 | 237fe57875d24c9eb8c1072d7d3b0aef | WARNING  | module_admin.service.login_service:get_current_user:259 - 用户token已失效，请重新登录
+2025-08-04 17:36:02.610 | 846fa417525642ff849f09134032777d | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 17:36:02.998 | 4152b9dcb4c14c35871abe95b6c5fb0a | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为fa8b6ccb-5f69-4e87-b8c8-536ca6dbabfb的会话获取图片验证码成功
+2025-08-04 17:37:27.738 | 2a73280681d74279a5acdde54eb732a5 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 17:37:27.784 | 6593f5a189024107832b0590fa73e124 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:37:28.125 | d094d2e28b7b41c2b3300c19d2ba2670 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:37:30.588 | 4f0356abf9ab454993346c6e66380dbd | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 17:37:31.530 | 142aaa8f02414dc2a5c35cb5c8cb9071 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为99eac9c5-a4f5-4603-ae87-7b069b0bc6eb的会话获取图片验证码成功
+2025-08-04 17:37:38.897 | 835d456f56ea48da8af9f9b8699e8ebe | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 17:37:40.539 | a93a6f9bff53473a85d75884694d799c | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为427c1e8b-948d-4961-a359-b4a7a49cc336的会话获取图片验证码成功
+2025-08-04 17:37:42.572 | ddfeec5da358428fb3b9988e8bb3f90b | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为31a88b72-eb8b-4c4e-800c-bd2da7112a05的会话获取图片验证码成功
+2025-08-04 17:37:47.949 | 239bc9c787be4a6d8e7bfb0c3fb8c7bf | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 17:37:47.982 | ca727439c4124831b4708282d18f3eb8 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:37:48.012 | d71800baaeef46febede27ab54d2b699 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:38:35.722 | f487933713df4f0cba4b979708ecbe27 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:38:35.762 | 3439f1c685494e4393f0fa13c402e859 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:38:45.930 | 9172a45ec2b941a79c7ab1fcb2ce497b | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:38:45.988 | 9914240c33d84798a61612a1aed242cb | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:38:49.113 | 326a2473c0294e75862201f17f572c77 | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 17:38:49.367 | 051a3a1d09f34ef2aececa12f7e63259 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为1f4f90b9-9635-4c8d-ab4e-446698d79aeb的会话获取图片验证码成功
+2025-08-04 17:39:33.655 | 49f89ae88ac5450ca66af0c2f7c118f8 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 17:39:33.704 | d233a8902d9140b588f418f4815a009f | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:39:33.735 | 8982033188ae4e738f4a24a15a5aaa1b | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:40:58.262 | 71664aecbb524a9395b728634a4d859e | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:40:58.343 | 15d3744368ad4c07ba6d7954ab0c5c53 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:41:17.619 | 3e891670992a4692a42af06bc2e71580 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为c964d4c7-8ad9-4785-9f57-d1979626a23c的会话获取图片验证码成功
+2025-08-04 17:41:41.159 | 3fce35d13a1440ed9cd95a8f5d3f01ae | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 17:41:41.203 | cd96c9d642e24e56afb9df23c3b4627a | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:41:41.236 | 4fee2ac69509461abbb58649c552d345 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:42:54.810 | 73a8c95167b44f83a323488c32c089e2 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:42:54.883 | 3b9cd88bc44f4b269914393545a023b6 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:43:08.877 | 7325179d4cf44974adf22a9e652fdc32 | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 17:43:10.429 | 75ac6842c0da4f83b9d0452cb283fb7f | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为45efd71a-ac71-4d5e-9e96-e57ae463dfc2的会话获取图片验证码成功
+2025-08-04 17:43:20.255 | 2bb46d12f16644df9ec9302051e89831 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 17:43:20.311 | feb5f10f6fe34d8b862ce953abd7588e | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:43:20.344 | d5dbd8d6e25c4e14a4a152523c23cb5b | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:43:30.203 | a7ab08e802e64e8ca1c5ea8e6edf0fcf | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:43:30.311 | f5920c97597e4efeaaac89940986323d | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:44:19.933 | 45a6483d127f484f9e6fd74a5a68e61c | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 17:44:19.987 | 666252cdac32459fb14f796eac53cefa | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:44:20.025 | 55bf959b76b7416f8fa1db5bce2fb95b | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:45:39.217 | f7883cde7ebf452abb75ef6409a98000 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:45:39.326 | 5ab4fc7f0651450a83d982db0a38af2e | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:45:56.001 | 084b7b77242645bfb0b450c7caa3b166 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:45:56.320 | 4605e92ea0b540e6ac1346685135ad08 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:46:33.258 | 12e5d6b165834327a56cf77622a66956 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:46:33.347 | 619fed9bbb4c4e79beda1e1bd06e3038 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:46:40.309 | c0615dbec8ba49b093e82515a7226b64 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:46:40.584 | 566238af88b24998bbd79121cd40f584 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:52:09.963 | 55a30c0f06cb4b1cb54fa28f4770d353 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为219271f0-3f43-4727-9164-f0747f194cd8的会话获取图片验证码成功
+2025-08-04 17:54:30.721 | eee5ec1a8a844c638fe3420e3a44d590 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 17:54:30.779 | 97840b6956f449b797dbbe5cd5a7a365 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:54:30.825 | 0be58ba85f684ff88c058e1913643681 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:57:03.128 | 2bb5ab63b5414bab9f24858e01c8d5a0 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:57:03.256 | f90e9629107840339bc280a4508183ef | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:57:47.678 | bc21aa93f28544b2abe4f960f90035b0 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:57:47.839 | 15d959741ace4321bcfddcae13c0a258 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:58:54.061 | 07bd565d430b42c685da80e9bf55df46 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:58:54.506 | 1ede61adba8f457cace0f4189ec0b2bd | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 17:59:38.086 | c95cad7d1e65400a82c344361c807aa8 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 17:59:38.257 | c81075f083b84b30928cd728351b1d4e | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:00:23.151 | af8508df128d477cb522ffbbccab7b4a | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为ad7f2f91-e2ca-4a40-8538-5d01a8966fdc的会话获取图片验证码成功
+2025-08-04 18:00:37.513 | d31ab45a136047a7b63db812652b88a1 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 18:00:37.577 | d41817d7dc174b36bcb21dc48c7e74cf | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:00:37.618 | ecb2fb0ebc82486ca5049eefd8654370 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:01:04.034 | 112d39a39f11459caea0288fd16be65f | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:01:04.254 | b9a682466eba455da5efa7474bc95ed4 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:02:32.676 | 0f8421a75433487f9da6e0d819b588b5 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:02:32.817 | 488a935de2ff4a43b7cc5d1bce9b2024 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:03:14.009 | 24f42575b2ae4ab1ab60cc5934656f12 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:03:14.140 | 835eb21e7d704d40a5f013c38334671a | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:03:26.842 | b75a4bc846764229b927045d15b7e3c8 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:03:26.928 | ba84554027014d5b80e2f9491d741fed | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:05:42.273 | 6ed449f5a2e64a71b083ecff8eeb60a5 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:05:42.361 | 5d74bb1638b7455cbf265a169bf70c1e | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:08:45.722 | e3cc28d7c5f64d908b62e924170eb132 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:08:45.856 | a601a46cd4e04d6b9f34cc1f87a2e595 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:11:09.257 | 3aeb43ab0642491f8244ab327c3155c5 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:11:09.404 | b1dae77dfa384ead8b88640a0d94bdc2 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:14:35.219 | d062cb44cd724231a45ec77a8ef9975b | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:14:35.337 | b40ca0c247dc42e0add1d3acc4a6de5d | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:15:15.136 | ded50b81f26b4ced8722625474edb349 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:15:15.287 | 5d682604563445e3bd850182ef5727c1 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:16:39.185 | 17997b710fc940008757ebf2c0c761c0 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:16:39.300 | c431041d589849728ea1ac22ff5b29a4 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:16:55.402 | 379a25788a914324bebb607050b543e2 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:16:55.504 | 52c48ccb5167477a86fa4d81bb168fe4 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:17:04.143 | 12d626ada47d4b53a1c544a46b9330ce | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:17:04.216 | a63d96d1ac2c47c8a3f46bc018912675 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:25:21.056 | c83a3f0fa7fb4e7aa5fa18da6e95e015 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:25:21.176 | 11c72c8f188c4e9a985a527785ec3baa | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:27:36.921 | d5712e85a7264d3eb1090268bfdf0a5f | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:27:37.156 | 148cf7caa39a4398ab4ef5c54611dfa8 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:32:17.227 | f9d6f82afa7c486598144e845e76cda0 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为d8c1d3d5-9b6d-4681-a9a0-4a8b9fe5ee76的会话获取图片验证码成功
+2025-08-04 18:32:24.407 | d2897625e41a480799dd8013e3e9013a | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 18:32:38.976 | 99d4d81604864de0a28d152ef24ed70b | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 18:32:39.566 | 13e17aeaa46343e289d2d709ed67c7e1 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为89d44ce8-3d49-4483-9f3e-9e35fdc5f872的会话获取图片验证码成功
+2025-08-04 18:32:45.409 | 8fa8ba7941c347c5b060fab353c6a932 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 18:32:45.455 | a5368bf3351a455c815b5ecc3c4cc720 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:32:45.488 | e8c7fed83b2940668ba0e80e9d0cd940 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:33:14.843 | bd6132f0810c48838e993cffefd4627c | INFO     | module_admin.controller.user_controller:get_system_dept_tree:50 - 获取成功
+2025-08-04 18:33:14.844 | 111e6e46c2e14336b493eb015556385d | INFO     | module_admin.controller.user_controller:get_system_user_list:68 - 获取成功
+2025-08-04 18:33:14.846 | ee2e9a45f3c34352bf377ce343ecb540 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 18:33:14.853 | 654bc7ffcc5b4e5ba49a426167590534 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 18:33:14.854 | 4f87291a162f4ef6a5f52831a1fd856c | INFO     | module_admin.controller.config_controller:query_system_config:106 - 获取成功
+2025-08-04 18:35:19.292 | 92cf8abe508e4ce682bfa04de547e2f0 | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 18:35:19.877 | 4c096e940b0743f18eedfa85c19abd05 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为42b91051-0a9b-4228-aff8-84f22cb9fb2c的会话获取图片验证码成功
+2025-08-04 18:35:34.812 | 159b695aa2c2414996115c4ff7b1e0cb | WARNING  | module_admin.service.login_service:authenticate_user:98 - 用户不存在
+2025-08-04 18:35:34.812 | 159b695aa2c2414996115c4ff7b1e0cb | WARNING  | module_admin.annotation.log_annotation:wrapper:123 - 用户不存在
+2025-08-04 18:35:44.778 | fd64113d23a644a39d583bd94365bf93 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 18:35:44.822 | c4332c8611104c0ca88d89044182da42 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:35:44.855 | 7a1bd01ced544786a5ac9794666581f5 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:35:49.763 | a8d14aab578d47a68032c2c17dd76860 | INFO     | module_admin.controller.user_controller:get_system_dept_tree:50 - 获取成功
+2025-08-04 18:35:49.765 | 9f4fbdb98ef84290a998553edbee31c4 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 18:35:49.769 | d874a0934b81466691da09687edd97c6 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 18:35:49.771 | 257e39bdbf674d64a7de51507a1cd00f | INFO     | module_admin.controller.config_controller:query_system_config:106 - 获取成功
+2025-08-04 18:35:49.777 | 9033bd1762e84299ad0149fdb4c46d3b | INFO     | module_admin.controller.user_controller:get_system_user_list:68 - 获取成功
+2025-08-04 18:38:16.105 | b4a9b118acb945b3816bd8ddf85b2277 | INFO     | module_admin.controller.user_controller:query_detail_system_user:233 - 获取user_id为的信息成功
+2025-08-04 18:38:38.303 | 8e5060a55dbd44cca2e8a55fa95d46b7 | INFO     | module_admin.controller.user_controller:query_detail_system_user:233 - 获取user_id为151的信息成功
+2025-08-04 18:39:19.495 | 6b4a60b9c54f417daa5fae877bf6f61b | INFO     | module_admin.service.user_service:edit_user_services:283 - MongoDB密码更新成功: cs3
+2025-08-04 18:39:19.497 | 6b4a60b9c54f417daa5fae877bf6f61b | INFO     | module_admin.controller.user_controller:reset_system_user_pwd:175 - 更新成功
+2025-08-04 18:40:02.196 | ab67e90661694d47abf70f62b49c8278 | INFO     | module_admin.controller.user_controller:query_detail_system_user:233 - 获取user_id为151的信息成功
+2025-08-04 18:40:12.262 | 6340e21abc204c6286478cc2dbebf72d | INFO     | module_admin.controller.user_controller:query_detail_system_user:233 - 获取user_id为151的信息成功
+2025-08-04 18:45:26.798 | 5a535e58013b4323815e715f1148d88d | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 18:45:26.806 | 825b893f8826468d9237e0b3ae749cb9 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 18:45:32.090 | a2c38ae3894e48c1b296a2ec14087ac5 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2001的信息成功
+2025-08-04 18:45:32.099 | 34a9fb2a836b45bd96acaaf11fb69635 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 18:45:38.595 | 7a7d4c7fe26d463c86084fef77fb1f3c | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 18:45:38.668 | d1a15067cdd944a28f734ef78afa5b16 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 18:45:40.454 | 9559b1f59ba549d6ac00f90195a88e27 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:45:40.559 | 6e4d4702d8c24db0a7f5b2175499d0b1 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:45:41.323 | 76204b017fa24c3b98cbfa55f421c8d7 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 18:45:41.329 | f4e5348d224d41588f696ed8ff2fb937 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 18:45:41.334 | 9b1ecd08726b4044805121c6cd7ffa1d | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 18:46:01.023 | e05314315f30466697e3779103cd4e79 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 18:46:01.032 | fc1aa52cc731499c9c48440921fbac32 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2001的信息成功
+2025-08-04 18:46:13.121 | 48033e9e7c93470a85b5a237013ca04d | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 18:46:13.195 | a0054b7638a74d4e9cad3dde465bd977 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 18:46:15.857 | 8be7d3ebe2914e7f9e3df748288c9d8d | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:46:15.999 | 04ede8b9c9e1429aa8fc1b12955d32b0 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:46:17.274 | 453196dd1a404d129605e558ccf1e834 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 18:46:17.277 | 623b999aad2b48f2bfe2a18e93a38d30 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 18:46:17.283 | 9382585def9a4df58eca9b4f05d59e85 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 18:46:32.953 | 443ac104e17040c480a2dfdd04688cb7 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:46:33.041 | 39441c981ac14ff49f05fd9fb547eabe | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:46:40.306 | 714b0e4437ff463baa042240829df1da | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 18:46:40.311 | 0be1877d47c946298e3d94f78a71d847 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 18:46:40.316 | 84253185536e448089f40053e7df40b3 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 18:46:43.956 | 6db8030629a544f1b63d3c274aaad445 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 18:46:43.966 | e4a8dbb6a22743e8ad48f213769d714c | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2001的信息成功
+2025-08-04 18:47:08.525 | 039cce9c35c24c6fa092be2bc05526db | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 18:47:08.613 | f02268ffbce3455faea71df909c898b2 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 18:47:14.303 | 06125384fbae4d58bfe80c937b733a9f | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:47:14.378 | 028b3d16dc9c4dcdb4652ab375bcb164 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:47:15.631 | 64203c27615940e5adf988f8d82b7402 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 18:47:15.641 | cfdae4fd66704c9db03baa0448ace58a | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 18:47:15.648 | 2668d7cf0c0b4a858898e61661637f19 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 18:47:44.520 | edd4c5e3da134244afe95d6d8d8e9e82 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:47:44.616 | 3dfcc11670344a76917b80e3bec5e222 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:48:53.078 | 71c4e660b1fe4ce1919fd5e5f2911740 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:48:53.174 | 314f6640195d4e81a874c00e5f7402d0 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:49:08.502 | ff47af7837c94fbcb4f7a10190f27d91 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 18:49:08.638 | 81dc4f54bd09462fb00031b6883359de | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 18:50:43.428 | 5ed6d1b278c44d5fa620829034186ece | WARNING  | module_admin.service.login_service:get_current_user:259 - 用户token已失效，请重新登录
+2025-08-04 18:50:43.567 | 721245534edb495e98e9172c288f1fe9 | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 18:50:43.751 | cb0451f5ecff4883a07f2bf8dfffe7dd | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为d1a89a32-484d-4f91-8bbc-fb4697f90615的会话获取图片验证码成功
+2025-08-04 18:51:30.585 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 18:51:30.585 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 18:51:37.495 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 18:51:37.497 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 18:51:37.541 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 18:51:37.541 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 18:51:37.552 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 18:51:37.711 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 18:51:37.748 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 18:51:37.748 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 18:51:39.669 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 18:51:39.670 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 18:51:44.278 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 18:51:44.279 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 18:51:44.319 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 18:51:44.319 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 18:51:44.330 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 18:51:44.454 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 18:51:44.490 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 18:51:44.490 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 18:51:50.171 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 18:51:50.172 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 18:51:55.237 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 18:51:55.238 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 18:51:55.277 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 18:51:55.278 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 18:51:55.289 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 18:51:55.426 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 18:51:55.462 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 18:51:55.462 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 18:52:04.258 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 18:52:04.258 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 18:52:10.682 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 18:52:10.684 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 18:52:10.727 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 18:52:10.727 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 18:52:10.737 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 18:52:10.883 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 18:52:10.923 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 18:52:10.924 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 18:52:11.132 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 18:52:11.132 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 18:52:15.856 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 18:52:15.857 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 18:52:15.903 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 18:52:15.903 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 18:52:15.914 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 18:52:16.041 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 18:52:16.077 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 18:52:16.078 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 18:52:22.988 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 18:52:22.988 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 18:52:27.905 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 18:52:27.906 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 18:52:27.953 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 18:52:27.954 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 18:52:27.965 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 18:52:28.103 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 18:52:28.143 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 18:52:28.144 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 18:52:40.805 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 18:52:40.806 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 18:52:48.747 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 18:52:48.748 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 18:52:48.792 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 18:52:48.792 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 18:52:48.802 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 18:52:48.958 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 18:52:49.003 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 18:52:49.004 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 19:07:54.729 | c538f5908e81488eb08e59b75d72bd5b | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 19:07:54.780 | 6e846244bb49474cb46972bd7babca8a | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:07:55.138 | 4fb79dc35c124bfb8b31a393044f48b1 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:08:53.309 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 19:08:53.309 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 19:09:00.891 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 19:09:00.892 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 19:09:00.968 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 19:09:00.970 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 19:09:00.986 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 19:09:01.177 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 19:09:01.221 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 19:09:01.221 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 19:25:46.534 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 19:25:46.535 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 19:25:46.584 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 19:25:46.584 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 19:25:46.596 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 19:25:46.729 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 19:25:46.771 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 19:25:46.772 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 19:27:46.633 | 20ef6b0954944be6939557e1cc07703d | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:27:46.716 | 2769c48025564273a51a03625815d5e4 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:29:23.848 | e478f461f580484db9c9040f8037b069 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:29:23.943 | e1af8e6cfee34725b59dd1b5ac20eda9 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:29:52.496 | 07dc931d133f4d57a0c837e726ff1635 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:29:52.516 | a0fb3a22f80c4f14947ce932b15d47ed | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:29:52.521 | 9aec6ea5bab14502887d3f61ef01a92b | INFO     | module_admin.controller.config_controller:query_system_config:106 - 获取成功
+2025-08-04 19:29:52.536 | c3c04a62b17b4caeabbd537af14a554b | INFO     | module_admin.controller.user_controller:get_system_dept_tree:50 - 获取成功
+2025-08-04 19:29:52.546 | 5d1edebdd60f4fb48ce406a5fee2f33f | INFO     | module_admin.controller.user_controller:get_system_user_list:68 - 获取成功
+2025-08-04 19:31:43.904 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 19:31:43.905 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 19:31:48.610 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 19:31:48.612 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 19:31:48.664 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 19:31:48.664 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 19:31:48.679 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 19:31:48.813 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 19:31:48.868 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 19:31:48.869 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 19:32:51.688 | bdff9765f29d43d39180184bbc2e6513 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:32:51.754 | af1ff86d73564fd78033b90db928f7d3 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:32:56.381 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 19:32:56.382 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 19:33:01.905 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 19:33:01.907 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 19:33:01.974 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 19:33:01.974 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 19:33:01.988 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 19:33:02.131 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 19:33:02.172 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 19:33:02.173 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 19:33:06.914 | f03dcfdd7e7d4916996b7afb90e60802 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:33:07.072 | bb9e242655e248a88c60608a23425721 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:33:45.246 | 6adb8c12451a4a9bb2ae3c8a95ffc8b5 | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 19:33:46.921 | 7f6d45089fb54da0950aa6076e298ec0 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为49e65c64-ef17-4185-a249-b7f1796ccdc0的会话获取图片验证码成功
+2025-08-04 19:33:51.794 | f07bd558d23e42459656beef9b08bcf0 | WARNING  | module_admin.service.login_service:authenticate_user:98 - 用户不存在
+2025-08-04 19:33:51.795 | f07bd558d23e42459656beef9b08bcf0 | WARNING  | module_admin.annotation.log_annotation:wrapper:123 - 用户不存在
+2025-08-04 19:33:58.054 | 5cf65b949c0c437c90b68d824e4ec517 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 19:33:58.108 | dbfb61ec6e13445b8b35b92c88bfb034 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:33:58.463 | b91b71aad91b4f9c872980ca2261dff7 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:35:15.803 | 51e07ff22ca34b0692c2ee378b3c4ace | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:35:15.939 | 9feabd23d7f14749bff8d3d90a7ac904 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:35:58.607 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 19:35:58.607 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 19:36:04.876 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 19:36:04.877 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 19:36:04.926 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 19:36:04.927 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 19:36:04.938 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 19:36:05.113 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 19:36:05.150 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 19:36:05.151 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 19:36:10.186 | 46279bd9de5046c7ac2e57370e344216 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:36:10.304 | 7a920a4dd62a4124b81e3b0c7603cf52 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:36:51.369 | ccfe32cf73a04104a68fd4bbdbdc44cb | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:36:51.503 | 51d21c355a8840f585f3c7ab3ba389ea | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:37:19.503 | 65d3cf11ec54430a878a62db656a0be6 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:37:19.543 | b12681ee1ba247678876e0e3e8f5ff64 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:39:51.027 | 9c8eb6e66a8a4d038ac3c0470c8a8e3b | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:39:51.204 | efadbdd2e4674a58b693014b10d043f8 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:40:06.400 | 1bea0088db7b48cf9b0cbfc4965a7460 | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 19:40:08.234 | 98318c3011be43fd835d8448dcffa5e7 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为6c0c5be5-8ea2-4147-92b5-b4db7d0ae3c8的会话获取图片验证码成功
+2025-08-04 19:40:15.040 | fada21407b694656bea2092c8026a7e0 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 19:40:15.109 | 29e7a9ba86c1406a98f4606c4bc141ba | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:40:15.476 | 20b2c1e4a8b147f7b0230388a644cfe2 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:41:07.344 | bca2af1af4884ea09132d4d087b35f8d | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:41:07.672 | 94254a8c553249dbb61c3b8104927e21 | INFO     | module_admin.controller.role_controller:get_system_role_list:53 - 获取成功
+2025-08-04 19:41:10.250 | e4b84ab1a57f412aa28703d84ad14df4 | INFO     | module_admin.controller.menu_controller:get_system_role_menu_tree:41 - 获取成功
+2025-08-04 19:41:10.259 | 5dd258f97d144200a8955e7750ad8247 | INFO     | module_admin.controller.role_controller:query_detail_system_role:159 - 获取role_id为101的信息成功
+2025-08-04 19:41:22.970 | ea98b4ebb51f4763a31f0af7093717c5 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:41:23.283 | 89cdce6488e240d2b3d9089ca561c614 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:41:28.084 | e3fc26d93e32482c8d14ab190a78c023 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:41:28.175 | 09b70bc084a748279db7b47b6ca8862f | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:41:35.577 | 873c9916ba0b42a89425f953e08aad0b | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:41:35.579 | 2147b7ba8a4a4a6989c9c12b18117b06 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:41:35.870 | 71db4dd321194cb09ab4884c26e0c2ea | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:41:47.985 | 2a28bcb74e82437d8b06d2d551901dc8 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:41:47.995 | 2661d1ca429042e49f808b7e02c97a07 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2000的信息成功
+2025-08-04 19:42:17.315 | c8ed585df3ca49d4b04dccaf66533d1e | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:42:17.612 | 601e23ea000e4778a095c04b3106a8fb | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2001的信息成功
+2025-08-04 19:42:45.666 | 7a68dd0d5c334848a464815a266988eb | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 19:42:45.910 | 8ce2beae274e48289f6faadeede8dd68 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:42:49.811 | 9a897f9ba5334459b2149f17f0a29a5a | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:42:50.077 | 766fe8284fe44e5bb36546a0f37f17bb | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2000的信息成功
+2025-08-04 19:42:53.683 | 7658729870134626805fd2e55acdc723 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:42:53.796 | ceb1071de6f248daac281a98f0da3160 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:42:55.544 | 54811115ccab486095e453a524ac06be | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:42:55.833 | d05cc4d113da41cebe87de231d8a7382 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:42:55.840 | 57c65960e56c49139f984d3b43de393f | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:43:36.433 | caa6e06e1f964870856754106525feb1 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:43:36.444 | 08b2ede044ad43f08f14e76a843941e4 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2001的信息成功
+2025-08-04 19:43:48.310 | 0bdd4cdf557a4908ac7f9292df9e2d71 | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 19:43:48.706 | dad712c51d314862b57192f35da2229f | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:43:50.749 | 907895bd77614c4584615068a3a37589 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:43:50.841 | 709ef4f104354bf7be8d83c6f712ff24 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:43:52.427 | a915d006893f4d879bba4f9c8926c075 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:43:52.735 | 2cb6a228faeb4320a441a143d4b9cf83 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:43:52.744 | 4d0c6e3520104719b8545f9659fe2ab7 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:44:43.472 | ca2bfadf9bdc427ba578d441353072cb | WARNING  | module_admin.annotation.log_annotation:wrapper:123 - 菜单已分配,不允许删除
+2025-08-04 19:44:47.286 | 60c2773e9e33458cb7475c339ab4a4f8 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2001的信息成功
+2025-08-04 19:44:47.297 | 0f787caecb1a4b5a9439af2344f53be1 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:45:01.892 | 11c0944a17e8422a8a6a422650dec9eb | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 19:45:02.292 | c38b4282d3ee43ccb60e3c091cb8528b | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:45:05.235 | 36e113027949472ba2bdf62f51f5b4ad | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:45:05.382 | 2ac95b49a7a840e2b8fa43d2f89c3eed | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:45:07.190 | 1ac3d97290924ff5a681c53c2df529bb | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:45:07.519 | c273fbe4838940e6aac674c21e7e394e | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:45:07.525 | 9138c6c8ca3b46c5a5bcf96ee6a239dd | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:45:21.786 | 9a51991d0c5c467f90d5401c8e856f79 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:45:21.794 | 7bf65d59c3fa4e0983fcda3397fe89e0 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2001的信息成功
+2025-08-04 19:45:32.825 | af2a420a9f6a462584ce459c2ccc60c8 | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 19:45:33.245 | 63158261eafb44a182afa4b708904a0f | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:45:34.632 | f1b85dfa88e3420abdfa3333e55098a3 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:45:34.935 | 682d7309ae834696ac2038c8df8bc060 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2000的信息成功
+2025-08-04 19:45:38.778 | a61bcdf1c252463a9053ff0bb08dc1bd | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:45:38.786 | 3fd0ba1589284b789c64ba01ddff84d3 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2001的信息成功
+2025-08-04 19:45:49.548 | 6c1711747b0c4941bd1d65b6efadce9c | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 19:45:49.940 | 47d4fdb1d9234f1ebd191b4f7d526383 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:45:53.781 | 9b373139f5484c2c907e59a8533ca49f | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:45:53.886 | 1a1a8bc1626144dd8bfc7fd2350d4f97 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:46:30.889 | 9696bdaf1bcd4b959b5cc716e376ed5b | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:46:30.982 | 513c8561a63d4ab189d735c55284fe72 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:47:14.823 | 77cc956c52ad4ba781dd4297e4fa88fd | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:47:14.923 | e34586a2cc7d45c4abaa667aa47dfa21 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:47:21.008 | 5e60f05487ae49999091a15a87dba024 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:47:21.320 | 2a7709bc31fa48f5b38372153cb913de | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:47:21.331 | 22d80ff70cff405db500d73a984e3a4b | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:47:29.360 | 5b8e31907da74c37bbbd76b56ff41993 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为100的信息成功
+2025-08-04 19:47:29.372 | c0845e3254484324b2d65f3590c6a77a | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:47:39.081 | 92698571d28f4226bf15f4b4f11da215 | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 19:47:39.489 | dcefe4e25d02480dbba2adf31bb1b873 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:47:41.913 | 25e3248e70254094922aa3c073ec89db | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:47:42.103 | db1e0708738540558d4383cf9780c178 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:47:43.966 | 7f350205e2734d61922e9a500ad48a3f | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:47:44.274 | a317a83783ef4600a5975f5e528aa492 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:47:44.280 | 4f8745ddb0c24b57a8e4bd8d8113774b | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:47:48.891 | 8219483e8a1d42b4b9e8f5246b250ba1 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:47:49.215 | 57e395c11b8442dcb7ee8b83d99d09fd | INFO     | module_admin.controller.user_controller:get_system_dept_tree:50 - 获取成功
+2025-08-04 19:47:49.223 | b618d91eb7624618a7af2b2bb90d6f46 | INFO     | module_admin.controller.user_controller:get_system_user_list:68 - 获取成功
+2025-08-04 19:47:49.231 | 17b55a9159624007b74c2302dad5535a | INFO     | module_admin.controller.config_controller:query_system_config:106 - 获取成功
+2025-08-04 19:48:01.575 | 285ca420dfa2447a8a9625a264eb6f4a | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:48:01.591 | 00460c97fcc14615a3ec4ff9a09e0c1a | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2000的信息成功
+2025-08-04 19:48:04.482 | b72bd8a75ca845ff9902d5d453ed5096 | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 19:48:04.886 | 8e9bcc1c649c4040a0f53d3c86f2284f | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:48:16.113 | 58320c2dae1642b4b015190af6bb43d7 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:48:16.394 | 98954a1b3dc740f19f0d659e75deef7f | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为100的信息成功
+2025-08-04 19:48:20.257 | 340c1808e8d145449287e017e543f26f | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 19:48:20.514 | 3754d9229b344a058c33b6edef3b4557 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:48:24.816 | a4b998396f0346e0afd1e50e3e54095a | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:48:25.101 | 26e7439f25d7490a83073bf749111097 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2001的信息成功
+2025-08-04 19:48:28.305 | 2b7747951ce14f0e98c02038179415ad | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 19:48:28.560 | 31da3216020e4fb0bb4f5204f54f3881 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:48:32.563 | b38632a22062450bbbcac46d84382c40 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:48:32.842 | 5c24fb56839148b29519c8b9221c1d24 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2000的信息成功
+2025-08-04 19:48:36.206 | 04e4147cfab140e0b77ebcb37eb88fee | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 19:48:36.474 | d8f854055d4f46ed8c10f9f7188d7432 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:48:40.159 | a850ad3a07a1470685c51a472d2b0bc2 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为1的信息成功
+2025-08-04 19:48:40.471 | c2f3f91d55d7477abdeeda71351f3cd7 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:48:43.282 | 01cf20fabf6b4f3c953090daae10f308 | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 19:48:43.550 | 4244f958b93d4beaa10b80cc2d97a096 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:48:49.317 | ede6cedf5b2d4bb88c61a1a4c6701c45 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为2的信息成功
+2025-08-04 19:48:49.612 | 945649a6ba114388b1107b1e4426e794 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:48:52.355 | 0086d68a59db4745acdfda26d08612e5 | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 19:48:52.605 | 243fdc2d574646f385a1324cf489a516 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:48:58.423 | 5167a1f1c1634787bf1825228362a183 | INFO     | module_admin.controller.menu_controller:query_detail_system_menu:112 - 获取menu_id为3的信息成功
+2025-08-04 19:48:58.715 | d30711dc12dd42b48763330389ebd2c6 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:49:01.698 | e071f189d56540448bd2d7ceb8e72598 | INFO     | module_admin.controller.menu_controller:edit_system_menu:92 - 更新成功
+2025-08-04 19:49:01.935 | f6b8a6a8a85243ef90fe09f833a14fac | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:49:06.015 | a6b5b432c1b54256aecc1329de27ab2c | INFO     | module_admin.controller.menu_controller:delete_system_menu:102 - 删除成功
+2025-08-04 19:49:06.405 | b470f77612224f60ba7d39c59c3efb82 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:49:09.688 | ba4dc34a4815427c89298dfc018539bf | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:49:09.764 | 63ab907f26404cdc93da6bd716b8aa6f | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:49:11.249 | b8d1ccab4e1c402c8516555b95fd1935 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:49:11.538 | cd064fc8103549dfb0c1f1bce7725036 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:49:11.551 | a2c0a0a69e184fbfb499ee478669a5da | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 19:49:17.821 | 95aca22bbac74f6fbe1e1bb012936045 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 19:49:17.923 | b346b8efc5204a38b72e207ee1aab3d1 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 19:49:19.532 | 3a63f8d2a53246488adc902b11aa7d5c | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:49:19.842 | 2fa1f95355d64a8d8f4f3488f341c223 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 19:49:19.857 | 22695e73b4714bab881af5cfb40ee5d4 | INFO     | module_admin.controller.menu_controller:get_system_menu_list:56 - 获取成功
+2025-08-04 20:35:50.671 | de4d8e97a5dc429eab22440250feae50 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为83852de2-ee96-4f1e-bae1-8512ba7306c0的会话获取图片验证码成功
+2025-08-04 20:37:07.039 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 20:37:07.040 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 20:37:11.865 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 20:37:11.867 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 20:37:11.916 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 20:37:11.916 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 20:37:11.928 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 20:37:12.093 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 20:37:12.137 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 20:37:12.138 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 20:44:05.780 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 20:44:05.781 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 20:45:55.298 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 20:45:55.299 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 20:45:55.337 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 20:45:55.337 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 20:45:55.347 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 20:45:55.532 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 20:45:55.570 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 20:45:55.571 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 20:46:01.112 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 20:46:01.112 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 20:46:05.884 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 20:46:05.886 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 20:46:05.935 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 20:46:05.935 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 20:46:06.075 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 20:46:06.265 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 20:46:06.407 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 20:46:06.408 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 20:46:44.642 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 20:46:44.642 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 20:48:57.805 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 20:48:57.806 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 20:48:57.844 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 20:48:57.845 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 20:48:57.857 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 20:48:57.987 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 20:48:58.025 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 20:48:58.026 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 20:49:29.171 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 20:49:29.171 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 20:49:54.742 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 20:49:54.743 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 20:49:54.787 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 20:49:54.787 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 20:49:54.799 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 20:49:54.928 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 20:49:54.963 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 20:49:54.964 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 20:50:12.602 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 20:50:12.603 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 20:51:14.784 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 20:51:14.785 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 20:51:14.834 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 20:51:14.835 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 20:51:14.848 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 20:51:15.045 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 20:51:15.080 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 20:51:15.080 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 20:51:23.753 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 20:51:23.754 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 20:51:28.740 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 20:51:28.742 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 20:51:28.793 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 20:51:28.793 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 20:51:28.804 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 20:51:28.942 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 20:51:28.987 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 20:51:28.988 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 20:53:59.130 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 20:53:59.132 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 20:54:04.196 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 20:54:04.196 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 20:54:04.239 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 20:54:04.240 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 20:54:04.253 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 20:54:04.399 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 20:54:04.440 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 20:54:04.440 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 20:54:22.973 | 32066834075f4d50bdb2f4cefcbe0c83 | WARNING  | module_admin.service.login_service:get_current_user:259 - 用户token已失效，请重新登录
+2025-08-04 20:54:24.197 | 9a69c8fbcbaa4ff4a8c9a427283c5c6c | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-08-04 20:54:25.055 | 5e4bd1ab13db4ad3a187a1254ee7b94a | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为8d372237-cdb6-4fc8-b394-1e581cbfc3b0的会话获取图片验证码成功
+2025-08-04 20:54:34.067 | 8cb96ab3ec7a4c399abed46a1959278e | WARNING  | module_admin.service.login_service:authenticate_user:98 - 用户不存在
+2025-08-04 20:54:34.067 | 8cb96ab3ec7a4c399abed46a1959278e | WARNING  | module_admin.annotation.log_annotation:wrapper:123 - 用户不存在
+2025-08-04 20:54:43.563 | d81d070b48cf4720930d5e4c79413658 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 20:54:43.610 | 6604ccc9597b49e2a23985f5091a5e75 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 20:54:43.649 | 5ee7782c07614eabbcb34b4f37a49180 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 20:55:04.018 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 20:55:04.019 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 20:55:09.067 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 20:55:09.068 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 20:55:09.122 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 20:55:09.123 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 20:55:09.134 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 20:55:09.272 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 20:55:09.312 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 20:55:09.313 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 20:55:22.260 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-08-04 20:55:22.261 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-08-04 20:55:29.465 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-08-04 20:55:29.466 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-08-04 20:55:29.514 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-08-04 20:55:29.514 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-08-04 20:55:29.527 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-08-04 20:55:29.664 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-08-04 20:55:29.701 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-08-04 20:55:29.702 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-08-04 20:55:29.732 | 129fb51ed9df4a2aa224a51f6a71b892 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 20:55:29.762 | 2f05b593e5f84d98ab7c18cd9b4566ee | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 20:55:30.610 | c80a4c10ef7b4759a02c321054b1eaa0 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 20:55:30.848 | 974068ff74774ed8b8d0cfe1d42baa2a | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 20:55:32.630 | 8d1af64948ed433ca6b5041a5102445a | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 20:55:32.858 | f7bf3e0006564781b791472fa0c63f84 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 20:56:59.553 | a07196fe09da4efe910475549227c864 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为14c60429-3cb7-4530-a213-31c95376c91b的会话获取图片验证码成功
+2025-08-04 20:57:18.096 | 8845b403c6864cc9a5aef3e5ab647d73 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-08-04 20:57:18.156 | 099b279587d545a08e5f59f96cfbf405 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-08-04 20:57:18.212 | 49875049b18b45429dc35bb29738243a | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-08-04 20:57:21.346 | ae6cfa1e34ba4ed9885616bf4d5e10d8 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 20:57:21.510 | 987a0873abaf45a0b85e311032fb7bb9 | INFO     | module_admin.controller.user_controller:get_system_dept_tree:50 - 获取成功
+2025-08-04 20:57:21.522 | b9b178f20b644b5a94e7d225799011e7 | INFO     | module_admin.controller.dict_controller:query_system_dict_type_data:145 - 获取成功
+2025-08-04 20:57:21.531 | 25a86bd364424770a17a403fcf08fa56 | INFO     | module_admin.controller.config_controller:query_system_config:106 - 获取成功
+2025-08-04 20:57:21.540 | d1c4f8e2d0964623a1ff5329acd9f4db | INFO     | module_admin.controller.user_controller:get_system_user_list:68 - 获取成功
+2025-08-04 20:57:25.618 | d9489fe069a04d2da5eb4881db0380bd | INFO     | module_admin.controller.user_controller:query_detail_system_user:233 - 获取user_id为的信息成功
+2025-08-04 20:57:36.577 | 9918132fbc9c4a528cf4f622e9975d7a | INFO     | module_admin.service.user_service:sync_user_to_mongodb:530 - 已加载环境配置文件: E:\lanbu2025\ruoyi-fastapi-backend\module_admin\service\../../.env.dev
+2025-08-04 20:57:36.578 | 9918132fbc9c4a528cf4f622e9975d7a | INFO     | module_admin.service.user_service:sync_user_to_mongodb:535 - MongoDB配置: MONGO_URI=mongodb://myusername:mypassword@192.168.10.69:27017/?authSource=admin&directConnection=true, DATABASE_NAME=fastgpt
+2025-08-04 20:57:36.605 | 9918132fbc9c4a528cf4f622e9975d7a | INFO     | module_admin.service.user_service:sync_user_to_mongodb:546 - MongoDB连接成功
+2025-08-04 20:57:36.629 | 9918132fbc9c4a528cf4f622e9975d7a | INFO     | module_admin.service.user_service:sync_user_to_mongodb:593 - 用户 cs9 成功同步到MongoDB
+2025-08-04 20:57:36.631 | 9918132fbc9c4a528cf4f622e9975d7a | INFO     | module_admin.controller.user_controller:add_system_user:97 - 新增成功
+2025-08-04 20:57:36.749 | 815026fe656045b7a25bfeb10b1b4f53 | INFO     | module_admin.controller.user_controller:get_system_user_list:68 - 获取成功

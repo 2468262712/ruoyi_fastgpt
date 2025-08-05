@@ -1,0 +1,94 @@
+2025-07-25 16:16:04.582 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-07-25 16:16:04.583 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-07-25 16:16:04.623 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-07-25 16:16:04.624 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-07-25 16:16:04.635 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-07-25 16:16:04.788 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-07-25 16:16:04.821 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-07-25 16:16:04.822 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-07-25 16:17:53.108 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-07-25 16:17:53.110 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-07-25 16:17:53.161 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-07-25 16:17:53.162 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-07-25 16:17:53.172 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-07-25 16:17:53.323 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-07-25 16:17:53.361 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-07-25 16:17:53.361 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-07-25 16:18:40.258 | ed9445a34bda4c8a9d03ee6cc79acabc | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为13bf5f31-8685-4136-a53d-97eca2f5e8b6的会话获取图片验证码成功
+2025-07-25 16:18:41.471 | 8c6c61c35b7344ceb9bfd187bb71a334 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-07-25 16:18:41.558 | f4ad6042719f44dd8cba0834b2d8b1a5 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 16:18:41.898 | 68d16f8751464788b716ba666818cc4b | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 16:27:35.920 | 60e05ae7f43b40ccbb19b9d163e69a06 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 16:27:36.039 | ee4b4375c18941ddbee63d590a8d6225 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 16:27:45.761 | 09d6ed6debef4142ae9a15917def87ea | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为657a6acc-13ba-48a6-895a-20b2e3ed62cc的会话获取图片验证码成功
+2025-07-25 16:27:54.120 | 915997a0496843c192669ef7f85e2c52 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-07-25 16:27:54.346 | 42bc01b9654949c5b3a87017a3547cca | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 16:27:54.466 | 80931a5563e442ab84ec2d3f838e6a1b | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 16:28:06.445 | 48b320b0e2ae42f5a5b8d17fcaf902bd | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 16:28:06.564 | 1d0b501fb6b24b64ad2ac28999cf53a1 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 16:31:38.615 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-07-25 16:31:38.616 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-07-25 16:31:38.650 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-07-25 16:31:38.650 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-07-25 16:31:38.663 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-07-25 16:31:38.798 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-07-25 16:31:38.836 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-07-25 16:31:38.836 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-07-25 16:34:54.150 | 6523a44468d54794b1118efd7b44ff99 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 16:34:54.186 | e9557e39f5d84d00afce14179cf024d6 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 16:35:03.976 | bcec25c312ef45e0a489131ca8b1febd | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 16:35:04.139 | ed76634522464cffb12198a6145157e6 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 16:55:37.207 | 9078bca6080b47379c1570bb1fbbc87e | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 16:55:37.446 | 3f3a3fc2427f45ad8ebfcd2723d1ba02 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 16:56:19.106 | b68ccd4e321d40179e8a993a230b82e2 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 16:56:19.297 | fa357d35b4cd4f7b81aacb1af9eaef46 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 16:56:31.566 | 91bc25d02096426fbacbd64b29393bb0 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 16:56:31.622 | 5f92a07b845949dfbc8e7a46a95ac4a7 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 16:56:34.848 | 202afc48e05749dca791a7215d0826f6 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 16:56:34.983 | 7d3b153fa30e4eb2b60577718fc56b99 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 16:56:39.873 | e6cd20c576ed4a4d9ea3a6f62aeb4e7e | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 16:56:40.043 | 77f3c8926f394b9a9e939b4fb6239873 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 16:58:35.255 | e53c38702b5548cd8f92ba5b75ed98b4 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 16:58:35.411 | e39576719d284837b8dbdcc3ff5de3e1 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 17:01:31.939 | 52c0345e858445e18088832b9b7015e1 | WARNING  | module_admin.service.login_service:get_current_user:259 - 用户token已失效，请重新登录
+2025-07-25 17:01:32.015 | a619cb8f181e4405a3f301f7d661d93d | INFO     | module_admin.controller.login_controller:logout:146 - 退出成功
+2025-07-25 17:01:32.136 | d7d62e6ef8df459faafd62d72a6e3ba0 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为6f3ebb38-6314-4afc-ba88-7c585f0eae73的会话获取图片验证码成功
+2025-07-25 17:01:47.100 | 56f8169b49c2406ab880d8d956a65086 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-07-25 17:01:47.146 | 2e542a74ce49481f848fc08ca7186428 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 17:01:47.488 | 2b31ee550c524bf5855ed4c502ce681a | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 17:02:17.004 | c4d4ea2b41cf4fb6809c91e12bb209f0 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 17:02:17.242 | 03cf3206aad34474844f372add023ba6 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 17:02:33.437 | 07275812a2bc4315af30426ae4b0b6f9 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 17:02:33.699 | 9e9baafe3c4640edaaf410752fdd0924 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 17:02:50.829 | 88adc505af5c4bbc984e055d7495f968 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 17:02:51.115 | e2b9be992f964f85b75844e1174dab18 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 17:10:18.074 | dfaafbc3132b4964b2214e92f4a02d46 | INFO     | module_admin.controller.captcha_controller:get_captcha_image:34 - 编号为22a81128-4892-40c9-93a9-c58a98122e9f的会话获取图片验证码成功
+2025-07-25 17:10:25.404 | f191e677b821431b957d5420807ee0d7 | INFO     | module_admin.controller.login_controller:login:71 - 登录成功
+2025-07-25 17:10:25.649 | 631c7258c481478c8122296e27e79207 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 17:10:25.750 | 1d1273dd311f43569b5999c7943ac3e3 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 17:10:57.791 | 46fe3a0bee484ca89f79b3ef31541db1 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 17:10:57.917 | 1ac09ec707454b6992e25e99191412b6 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 17:11:46.948 | 3faaf874797f4a2aa4786358c428c0df | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 17:11:47.082 | d2cece16819c487f829d07844942b486 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 17:12:27.949 | 68c04c7d25004efb9360c35df0544fc8 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 17:12:27.992 | f37011320d674f32a25c6970d0da7d41 | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 17:12:50.099 | 49e86247d5f04a878da02651c06fb301 | INFO     | module_admin.controller.login_controller:get_login_user_info:84 - 获取成功
+2025-07-25 17:12:50.207 | 3d70b14a34294c3d9c3f0ab6af3bcebc | INFO     | module_admin.controller.login_controller:get_login_user_routers:95 - 获取成功
+2025-07-25 19:40:28.383 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-07-25 19:40:28.384 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-07-25 19:40:28.436 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-07-25 19:40:28.436 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-07-25 19:40:28.447 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-07-25 19:40:28.598 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-07-25 19:40:28.641 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-07-25 19:40:28.641 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
+2025-07-25 19:40:49.742 |  | INFO     | config.get_redis:close_redis_pool:55 - 关闭redis连接成功
+2025-07-25 19:40:49.743 |  | INFO     | config.get_scheduler:close_system_scheduler:152 - 关闭定时任务成功
+2025-07-25 19:40:58.804 |  | INFO     | server:lifespan:35 - RuoYi-FastAPI开始启动
+2025-07-25 19:40:58.806 |  | INFO     | config.get_db:init_create_table:21 - 初始化数据库连接...
+2025-07-25 19:40:58.848 |  | INFO     | config.get_db:init_create_table:24 - 数据库连接成功
+2025-07-25 19:40:58.849 |  | INFO     | config.get_redis:create_redis_pool:22 - 开始连接redis...
+2025-07-25 19:40:58.859 |  | INFO     | config.get_redis:create_redis_pool:35 - redis连接成功
+2025-07-25 19:40:58.981 |  | INFO     | config.get_scheduler:init_system_scheduler:134 - 开始启动定时任务...
+2025-07-25 19:40:59.017 |  | INFO     | config.get_scheduler:init_system_scheduler:142 - 系统初始定时任务加载成功
+2025-07-25 19:40:59.017 |  | INFO     | server:lifespan:42 - RuoYi-FastAPI启动成功
