@@ -732,7 +732,19 @@ class UserService:
             await query_db.rollback()
             raise e
 
-
+    # @staticmethod
+    # async def get_user_import_template_services():
+    #     """
+    #     获取用户导入模板service
+    #     :return: 用户导入模板excel的二进制数据
+    #     """
+    #     header_list = ['部门编号', '登录名称', '用户名称', '用户邮箱', '手机号码', '用户性别', '帐号状态']
+    #     selector_header_list = ['用户性别', '帐号状态']
+    #     option_list = [{'用户性别': ['男', '女', '未知']}, {'帐号状态': ['正常', '停用']}]
+    #     binary_data = ExcelUtil.get_excel_template(
+    #         header_list=header_list, selector_header_list=selector_header_list, option_list=option_list
+    #     )
+    #     return binary_data
 
 
 
@@ -742,7 +754,7 @@ class UserService:
         获取用户导入模板service
         :return: 用户导入模板excel的二进制数据
         """
-        header_list = ['部门编号', '用户帐号', '用户昵称',  '手机号码', '用户性别']
+        header_list = ['部门编号', '登录名称', '用户名称',  '手机号码', '用户性别']
         selector_header_list = ['用户性别']
         option_list = [{'用户性别': ['男', '女', '未知']}]
         binary_data = ExcelUtil.get_excel_template(
@@ -758,11 +770,11 @@ class UserService:
         """
         # 创建一个映射字典，将英文键映射到中文键
         mapping_dict = {
-            'userId': '用户ID',
-            'userName': '用户账号',
+            'userId': '用户编号',
+            'userName': '登录名称',
             'nickName': '用户昵称',
             'deptName': '部门',
-            # 'email': '邮箱地址',
+           # 'email': '邮箱地址',
             'phonenumber': '手机号码',
             'sex': '性别',
             'status': '状态',
@@ -770,7 +782,7 @@ class UserService:
             'createTime': '创建时间',
             'updateBy': '更新者',
             'updateTime': '更新时间',
-            # 'remark': '备注',
+          #  'remark': '备注',
         }
         for item in user_list:
             dept = item.get('dept')
